@@ -10,7 +10,11 @@ for p in ROOT.rglob('*.html'):
     s=BeautifulSoup(p.read_text('utf-8'),'html.parser')
     if not s.html:continue
     count+=1
-    if s.html.get('lang')!='en':errors.append(f'Language: {p.relative_to(ROOT)}')
+    expected='es' if p.relative_to(ROOT).parts[0]=='es' else 'en'
+    if s.html.get('lang')!=expected:errors.append(f'Language: {p.relative_to(ROOT)}')
+    if (ROOT/'es/index.html').exists():
+        if len(s.select('#site-language'))!=1:errors.append(f'Language control: {p.relative_to(ROOT)}')
+        if {t.get('hreflang') for t in s.select('link[hreflang]')}!={'en','es','x-default'}:errors.append(f'Alternate languages: {p.relative_to(ROOT)}')
     if len(s.find_all('h1'))!=1:errors.append(f'H1: {p.relative_to(ROOT)}')
     for tag in s.find_all('script',type='application/ld+json'):
         try:json.loads(tag.string)
@@ -38,6 +42,13 @@ original=json.loads((ROOT/'_datos/tanques.json').read_text('utf-8'))
 if {t['slug'] for t in data['tanques']}!={t['slug'] for t in original}:errors.append('Vehicle identifiers changed during translation')
 for t in data['tanques']:
     if not (ROOT/'tanques'/t['slug']/'index.html').exists():errors.append('Missing tool profile '+t['slug'])
+if (ROOT/'es/index.html').exists():
+    spanish=json.loads((ROOT/'es/herramientas/tanques.json').read_text('utf-8'))
+    if {t['slug'] for t in spanish['tanques']}!={t['slug'] for t in original}:errors.append('Spanish tool identifiers changed')
+    eshome=BeautifulSoup((ROOT/'es/index.html').read_text('utf-8'),'html.parser')
+    escountries={t['data-v'] for t in eshome.select('[data-f="nacion"]')}
+    for card in eshome.select('[data-nacion]'):
+        if card['data-nacion'] not in escountries:errors.append('Spanish country filter mismatch: '+card['data-nacion'])
 print(f'{count} HTML pages checked; {len(errors)} errors.')
 for e in errors[:50]:print(e)
 sys.exit(bool(errors))

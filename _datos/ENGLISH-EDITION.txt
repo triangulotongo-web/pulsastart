@@ -24,3 +24,14 @@ historical re-audit of all 187 records. New guides cite specific museum sources.
 No AdSense approval or revenue outcome can be inferred from these checks.
 The original Spanish published version remains in Git commit
 67a96a885a9c9bbeac396464d688cf89f9217604.
+
+Automatic language selection added 27 November 2026:
+  language.js: navigator.language detection and manual en/es/auto choice.
+  _datos/bilingual.py: Spanish mirror of the CURRENT English edition in /es/.
+  _datos/spanish-cache.json: offline translation cache for the mirror.
+  _datos/test_language.cjs: detection, overrides, storage fallback and URL tests.
+The main generator includes the bilingual build. English-only passes skip /es/.
+Spanish source strings are reused where possible. New English strings need
+bilingual.py --fetch once, then normal generation works without network access.
+Shared images/styles remain single assets; each language has its own tool data.
+Game save keys are unchanged. Language preference uses pulsastart.language.

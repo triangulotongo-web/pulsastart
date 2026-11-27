@@ -32,7 +32,7 @@ def walk_json(x, apply, ld=False):
 
 def pages(apply=False):
     for path in ROOT.rglob('*.html'):
-        if any(p.startswith('.') or p.startswith('_') for p in path.relative_to(ROOT).parts): continue
+        if path.relative_to(ROOT).parts[0]=='es' or any(p.startswith('.') or p.startswith('_') for p in path.relative_to(ROOT).parts): continue
         soup = BeautifulSoup(path.read_text('utf-8'), 'html.parser')
         if not soup.html or soup.html.get('lang') != 'es': continue
         for node in list(soup.find_all(string=True)):

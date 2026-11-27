@@ -509,5 +509,5 @@ import subprocess
 import sys
 for script, args in [("english.py", ["apply"]), ("english_scripts.py", []),
                      ("english_polish.py", []), ("editorial.py", []),
-                     ("english_polish.py", []), ("check_english.py", [])]:
+                     ("english_polish.py", []), ("bilingual.py", []), ("check_english.py", [])]:
     subprocess.run([sys.executable, str(DATOS / script), *args], check=True)

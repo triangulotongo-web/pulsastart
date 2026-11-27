@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>El laboratorio de geometría del blindaje | PulsaStart</title>
+<meta content="Mueve el plato. Cambia el ángulo. Vea lo que realmente significa la geometría de armadura inclinada." name="description"/>
+<link href="https://pulsastart.es/es/herramientas/armour-lab/" rel="canonical"/>
+<meta content="#46552f" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="es_ES" property="og:locale"/>
+<meta content="PulsaStart · Guía de tanques" property="og:site_name"/>
+<meta content="El laboratorio de geometría del blindaje | PulsaStart" property="og:title"/>
+<meta content="Mueve el plato. Cambia el ángulo. Vea lo que realmente significa la geometría de armadura inclinada." property="og:description"/>
+<meta content="https://pulsastart.es/es/herramientas/armour-lab/" property="og:url"/>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;rect width='64' height='64' fill='%2346552f'/&gt;&lt;path d='M10 40h44v8H10zM18 30h24v10H18zM42 33h16v3H42z' fill='white'/&gt;&lt;/svg&gt;" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet"/>
+<link href="/estilo.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2735545643042840"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "El laboratorio de geometría del blindaje", "description": "Mueve el plato. Cambia el ángulo. Vea lo que realmente significa la geometría de armadura inclinada.", "inLanguage": "es", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "PulsaStart", "url": "https://pulsastart.es/es/quienes-somos/"}, "mainEntityOfPage": "https://pulsastart.es/es/herramientas/armour-lab/"}</script><link href="https://pulsastart.es/herramientas/armour-lab/" hreflang="en" rel="alternate"/><link href="https://pulsastart.es/es/herramientas/armour-lab/" hreflang="es" rel="alternate"/><link href="https://pulsastart.es/herramientas/armour-lab/" hreflang="x-default" rel="alternate"/><script defer="" src="/language.js"></script></head>
+<body>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="/es/"><b>PulsaStart · Guía de tanques</b><small>pulsastart.es</small></a>
+<nav aria-label="Secciones" class="site-nav">
+<a href="/es/">Catálogo de tanques</a>
+<a href="/es/epoca/primera-guerra-mundial/">1916–1918</a>
+<a href="/es/epoca/entreguerras/">Entreguerras</a>
+<a href="/es/epoca/segunda-guerra-mundial/">1939–1945</a>
+<a href="/es/epoca/guerra-fria/">Guerra Fría</a>
+<a href="/es/pais/">Por país</a>
+<a href="/es/prototipos/">Prototipos</a>
+<a aria-current="page" href="/es/articulos/">Artículos</a>
+<a href="/es/herramientas/">Comparador y juego</a>
+<a href="/es/quienes-somos/">Acerca de</a>
+</nav>
+<div class="language-control" data-language-ui=""><label for="site-language">Idioma</label><select aria-label="Idioma" id="site-language"><option value="auto">Automático (navegador)</option><option value="es">Español</option><option value="en">English</option></select><noscript><a href="/es/herramientas/armour-lab/" lang="es">Español</a> · <a href="/herramientas/armour-lab/" lang="en">English</a></noscript></div></div>
+</header>
+<main class="wrap"><article class="plain wide field-article"><div class="crumbs"><a href="/es/">Inicio</a> / <a href="/es/articulos/">Guías</a></div><span class="kicker">Nota de campo interactiva</span><h1>El laboratorio de geometría del blindaje</h1><p class="lead">Mueve el plato. Cambia el ángulo. Vea lo que realmente significa la geometría de armadura inclinada.</p><p class="fecha">Editorial PulsaStart · Actualizado <time datetime="2026-11-27">27 de noviembre de 2026</time></p>
+<h2>Un camino más grueso no es una predicción de penetración</h2>
+<p>Este diagrama original muestra una idea geométrica: una línea recta cruza más material cuando se encuentra oblicuamente con una placa plana. Cambie el grosor y el ángulo para ver cómo cambia el camino. El modelo es una losa ideal, no un tanque en particular.</p>
+<div class="lab" id="armour-lab"><div class="lab-controls"><label for="plate">Grosor de la placa <output for="plate" id="plate-label">45mm</output></label><input id="plate" max="150" min="10" step="1" type="range" value="45"/><label for="angle">Ángulo respecto a la normal de la placa <output for="angle" id="angle-label">60°</output></label><input id="angle" max="75" min="0" step="1" type="range" value="60"/><div class="botones"><button class="chip" data-angle="0" type="button">De frente</button><button class="chip" data-angle="45" type="button">45°</button><button class="chip" data-angle="60" type="button">60°</button></div><p aria-live="polite" class="lab-result"><output id="path">90,0 milímetros</output><span>Recorrido geométrico dentro de la placa</span></p><p id="multiple">2,00 × el grosor físico</p></div><figure><svg aria-labelledby="diagram-title diagram-desc" role="img" viewbox="0 0 520 330"><title id="diagram-title">Camino a través de una placa en ángulo</title><desc id="diagram-desc">Una línea horizontal cruza una placa inclinada. El segmento resaltado es el camino dentro del material.</desc><defs><pattern height="10" id="hatch" patternunits="userSpaceOnUse" width="10"><path d="M0 10L10 0" opacity=".2" stroke="currentColor"></path></pattern></defs><polygon fill="url(#hatch)" id="slab" points="205,290 250,290 320,40 275,40" stroke="currentColor" stroke-width="2"></polygon><path d="M30 165H490" stroke="currentColor" stroke-dasharray="7 7" stroke-width="2"></path><path d="M215 165H305" id="inside" stroke="#ba5b23" stroke-width="8"></path><path d="M260 165L315 70" id="normal" stroke="currentColor" stroke-width="2"></path><text fill="currentColor" font-size="15" x="25" y="145">Camino recto →</text><text fill="currentColor" font-size="14" x="20" y="310">Naranja: distancia dentro de la placa</text></svg><figcaption>Esquema original. Se recorta la extensión de la placa; Las dimensiones utilizan una escala ilustrativa.</figcaption></figure></div>
+<noscript><p class="note">Los controles deslizantes requieren JavaScript. El ejemplo predeterminado es 45 mm a 60°: 45 ÷ cos(60°) = 90 mm. Los ejemplos siguientes siguen estando disponibles.</p></noscript>
+<h2>El calculo</h2><p><b>Longitud del camino = espesor físico ÷ cos(ángulo).</b> El ángulo se mide entre la trayectoria y la placa normal, una línea perpendicular a la superficie. Un ángulo de cero grados es un cruce recto, por lo que el camino es igual al espesor.</p>
+<div class="tabla-scroll"><table class="specs"><caption>Ejemplos resueltos para una placa ideal de 45 mm</caption><thead><tr><th scope="col">Ángulo desde lo normal</th><th scope="col">Longitud del camino</th><th scope="col">Multiplicador</th></tr></thead><tbody><tr><td>0°</td><td>45,0 milímetros</td><td>1.00×</td></tr><tr><td>45°</td><td>63,6 milímetros</td><td>1,41×</td></tr><tr><td>60°</td><td>90,0 milímetros</td><td>2.00×</td></tr></tbody></table></div>
+<h2>Qué enseña esto y dónde termina</h2><p>Dos placas con el mismo espesor físico pueden presentar recorridos geométricos diferentes. Esa es la lección. El modelo no contiene propiedades del material, comportamiento del proyectil, velocidad, uniones ni detalles de fabricación. No puede responder si se perforará la armadura o si se convertirá una especificación histórica en un espesor equivalente al de un arma real.</p><p>El ángulo está limitado a 75° para que la ilustración sea legible. La fórmula crece rápidamente cerca de 90°, donde una línea ideal se vuelve paralela a una placa infinitamente extendida. Ese límite matemático es otra razón para no tratar este dibujo como un modelo de vehículo completo.</p>
+<h2>Pruebe una predicción primero</h2><p>Antes de mover un control deslizante, prediga el resultado de duplicar el espesor manteniendo el ángulo fijo. Entonces pruébalo. Luego mantenga el espesor fijo y cambie el ángulo de 30° a 60°. La trayectoria no se duplicará simplemente porque el ángulo se haya duplicado: la relación utiliza un coseno, no un multiplicador de línea recta.</p>
+<p>Para conocer el método de lectura más amplio, consulte <a href="/es/articulos/reading-tank-specifications/">cómo leer las especificaciones del tanque</a>. Todos los valores aquí se calculan localmente en su navegador. No se almacenan ni envían entradas a ninguna parte.</p>
+<aside class="reading-next"><h2>Sigue explorando</h2><a href="/es/articulos/reading-tank-specifications/">Cómo leer las especificaciones de un tanque</a> · <a href="/es/herramientas/armour-lab/">Prueba el laboratorio de geometría de armadura.</a> · <a href="/es/articulos/">Todas las notas de campo</a></aside></article></main>
+<footer class="site-foot">
+<div class="wrap">
+<p>PulsaStart · Guía de campo del tanque. Las fotografías se acreditan en cada perfil con su autor, licencia y fuente.</p>
+<nav aria-label="Información">
+<a href="/es/novedades/">Novedades</a>
+<a href="/es/quienes-somos/">Acerca de</a>
+<a href="/es/aviso-legal/">Aviso legal</a>
+<a href="/es/privacidad/">Privacidad y cookies</a>
+<a href="mailto:tatifray835@gmail.com">Contacto</a>
+</nav>
+</div>
+</footer>
+<script defer="" src="/es/herramientas/armour-lab.js"></script></body>
+</html>

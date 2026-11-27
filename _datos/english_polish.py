@@ -23,7 +23,7 @@ def correct(s):
     return s
 def apply():
     for p in ROOT.rglob('*.html'):
-        if any(x.startswith(('_','.')) for x in p.relative_to(ROOT).parts):continue
+        if p.relative_to(ROOT).parts[0]=='es' or any(x.startswith(('_','.')) for x in p.relative_to(ROOT).parts):continue
         soup=BeautifulSoup(p.read_text('utf-8'),'html.parser')
         if not soup.html:continue
         for n in list(soup.find_all(string=True)):
