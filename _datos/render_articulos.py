@@ -129,4 +129,3 @@ escribir("articulos/index.html", head("Artículos: comparativas, listas, glosari
   </section>
 {idx}</main>
 ''' + pie(1))
-

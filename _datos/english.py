@@ -51,7 +51,7 @@ def pages(apply=False):
         if apply:
             soup.html['lang']='en'
             result=str(soup).replace("' tanques'", "' tanks'").replace("' tanque'", "' tank'")
-            path.write_text(result+'\n',encoding='utf-8')
+            path.write_text(result.rstrip()+'\n',encoding='utf-8')
     p=ROOT/'herramientas/tanques.json'
     data=walk_json(json.loads(p.read_text('utf-8')),apply)
     if apply: p.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')

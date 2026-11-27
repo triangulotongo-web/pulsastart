@@ -27,7 +27,7 @@ def page(path,title,desc,body,kind='Field notes',script=''):
     template.main.append(BeautifulSoup(f'<article class="plain wide field-article"><div class="crumbs"><a href="../../">Home</a> / <a href="../../articulos/">Field notes</a></div><span class="kicker">{kind}</span><h1>{title}</h1><p class="lead">{desc}</p><p class="fecha">PulsaStart editorial · Updated <time datetime="{DATE}">27 November 2026</time></p>{body}<aside class="reading-next"><h2>Keep exploring</h2><a href="../../articulos/reading-tank-specifications/">How to read a tank specification</a> · <a href="../../herramientas/armour-lab/">Try the armour geometry lab</a> · <a href="../../articulos/">All field notes</a></aside></article>','html.parser'))
     if script:
         tag=template.new_tag('script',src=script,defer=''); template.body.append(tag)
-    write(path+'/index.html',str(template)+'\n')
+    write(path+'/index.html',str(template).rstrip()+'\n')
 
 READING='''
 <nav class="contents" aria-label="On this page"><b>On this page</b><a href="#variant">Name the variant</a><a href="#protection">Read the armour</a><a href="#mobility">Separate speed from mobility</a><a href="#question">Ask a better question</a></nav>
@@ -130,31 +130,31 @@ def apply():
     intro.select_one('p').string='An independent guide to armoured vehicles: their history, design choices and the work of the crews behind the specifications.'
     intro.insert_after(BeautifulSoup(feature,'html.parser'))
     home.title.string='PulsaStart | Tanks, explained — history, field notes & interactive tools'
-    write('index.html',str(home)+'\n')
+    write('index.html',str(home).rstrip()+'\n')
     # Log the actual release, without inventing a historical publication date.
     for path in ['index.html','novedades/index.html']:
         p=ROOT/path; s=BeautifulSoup(p.read_text('utf-8'),'html.parser')
         log=s.select_one('.novedades')
         if log and not log.find('time',datetime=DATE):
             log.insert(0,BeautifulSoup(f'<li><time datetime="{DATE}">27 November 2026</time><p>English edition: new field guides, the interactive armour geometry lab, revised comparisons and a clearer source policy.</p></li>','html.parser'))
-        write(path,str(s)+'\n')
+        write(path,str(s).rstrip()+'\n')
     for path in ['articulos/index.html','herramientas/index.html']:
         s=BeautifulSoup((ROOT/path).read_text('utf-8'),'html.parser')
         for n in s.select('.editorial-links'): n.decompose()
         links='''<section class="editorial-links field-routes" aria-label="New field guides"><a href="../articulos/reading-tank-specifications/"><b>Read the specification, not just the numbers</b><span>A practical comparison method.</span></a><a href="../herramientas/armour-lab/"><b>The armour geometry lab</b><span>An original interactive explanation.</span></a><a href="../articulos/reading-tank-photographs/"><b>Read a tank photograph</b><span>Variants, captions and provenance.</span></a></section>'''
         s.select_one('.intro').insert_after(BeautifulSoup(links,'html.parser'))
-        write(path,str(s)+'\n')
+        write(path,str(s).rstrip()+'\n')
     # Make the re-audit scope honest, rather than claiming every datum is verified.
     p=ROOT/'quienes-somos/index.html'; s=BeautifulSoup(p.read_text('utf-8'),'html.parser')
     article=s.select_one('article'); article.clear()
     article.append(BeautifulSoup('''<span class="kicker">About PulsaStart</span><h1>A small project, with room for better questions.</h1><p>PulsaStart is Retcheno’s independent tank-history project, based in Abarán, Murcia, Spain. It grew out of the documentation work for the game <em>Tormenta de Acero</em>.</p><h2>What you will find here</h2><p>Vehicle profiles give you a starting reference. Field notes explain how to interpret specifications and images. Interactive tools let you explore an idea rather than just read a conclusion.</p><h2>Sources and editorial limits</h2><p>Sources are linked where they support an example or claim. Many older profiles rely on Wikipedia; selected revised pages now include museum references. The collection has not undergone a complete historical re-audit. A translated entry is not automatically a newly verified entry.</p><p>We distinguish a vehicle family from a particular variant where the available material permits it. Missing or uncertain information should remain visible rather than be filled with a confident guess. Our geometry lab is a teaching model, not a ballistic simulator.</p><h2>English edition</h2><p>The English edition was introduced on 27 November 2026. Existing Spanish material was translated with automated assistance; the new field notes and interactive explanations were written for this edition with AI assistance. Technical terminology and historical claims may still need corrections. No museum affiliation, first-hand vehicle testing or expert peer review is implied.</p><h2>Photographs and diagrams</h2><p>Vehicle photographs link to their Wikimedia Commons records and retain the author and licence shown in their captions. Our teaching diagrams are schematic illustrations, not archive photographs.</p><h2>Corrections</h2><p>Found a problem? Email <a href="mailto:tatifray835@gmail.com">tatifray835@gmail.com</a> with the page address, the sentence or figure in question, and a source if you have one. Corrections to a few revised pages should not be read as verification of the entire catalogue.</p>''','html.parser'))
-    write('quienes-somos/index.html',str(s)+'\n')
+    write('quienes-somos/index.html',str(s).rstrip()+'\n')
     # Explain the photo/table distinction on the existing T-34 record.
     p=ROOT/'tanques/t-34/index.html'; s=BeautifulSoup(p.read_text('utf-8'),'html.parser')
     if not s.select_one('#variant-note'):
         note=BeautifulSoup('''<aside class="note" id="variant-note"><b>Two variants on this page.</b> The photograph shows a T-34-85; the main data card describes a 76 mm configuration, with some family-wide figures. Do not read the image as a visual specification of the table. <a href="../../articulos/reading-tank-photographs/">How to read the photograph</a>.</aside>''','html.parser')
         s.select_one('.prose').insert(0,note)
-    write('tanques/t-34/index.html',str(s)+'\n')
+    write('tanques/t-34/index.html',str(s).rstrip()+'\n')
     # Correct the most misleading assertions in the reviewed T-34 record.
     s=p.read_text('utf-8')
     s=re.sub(r'It was the direct reason[^<]*', 'Its appearance influenced German tank development and up-gunning decisions; those changes should not be reduced to a single cause. ',s)
@@ -163,7 +163,7 @@ def apply():
     for path in ['404.html','aviso-legal/index.html','privacidad/index.html']:
         p=ROOT/path; s=BeautifulSoup(p.read_text('utf-8'),'html.parser')
         for tag in s.find_all('script',src=re.compile('adsbygoogle')): tag.decompose()
-        write(path,str(s)+'\n')
+        write(path,str(s).rstrip()+'\n')
     # Sitemap includes new pages and accurate modification dates for the English release.
     p=ROOT/'sitemap.xml'; s=p.read_text('utf-8')
     for path in ['articulos/reading-tank-specifications/','articulos/reading-tank-photographs/','herramientas/armour-lab/']:

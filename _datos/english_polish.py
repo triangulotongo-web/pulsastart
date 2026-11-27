@@ -60,7 +60,7 @@ def apply():
             for slug,title in titles.items():
                 if a['href'].rstrip('/').endswith(slug) and not a.find('img'):
                     a.string=title
-        p.write_text(str(soup)+'\n',encoding='utf-8')
+        p.write_text(str(soup).rstrip()+'\n',encoding='utf-8')
     p=ROOT/'herramientas/tanques.json'
     def walk(x):
         if isinstance(x,str):return correct(x)
