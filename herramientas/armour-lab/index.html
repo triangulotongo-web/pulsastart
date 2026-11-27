@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The armour geometry lab | PulsaStart</title>
+<meta content="Move the plate. Change the angle. See what sloped armour geometry actually means." name="description"/>
+<link href="https://pulsastart.es/herramientas/armour-lab/" rel="canonical"/>
+<meta content="#46552f" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="en_GB" property="og:locale"/>
+<meta content="PulsaStart · Tank Field Guide" property="og:site_name"/>
+<meta content="The armour geometry lab | PulsaStart" property="og:title"/>
+<meta content="Move the plate. Change the angle. See what sloped armour geometry actually means." property="og:description"/>
+<meta content="https://pulsastart.es/herramientas/armour-lab/" property="og:url"/>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'&gt;&lt;rect width='64' height='64' fill='%2346552f'/&gt;&lt;path d='M10 40h44v8H10zM18 30h24v10H18zM42 33h16v3H42z' fill='white'/&gt;&lt;/svg&gt;" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet"/>
+<link href="../../estilo.css" rel="stylesheet"/>
+<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2735545643042840"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The armour geometry lab", "description": "Move the plate. Change the angle. See what sloped armour geometry actually means.", "inLanguage": "en", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "PulsaStart", "url": "https://pulsastart.es/quienes-somos/"}, "mainEntityOfPage": "https://pulsastart.es/herramientas/armour-lab/"}</script></head>
+<body>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="../../"><b>PulsaStart · Tank Field Guide</b><small>pulsastart.es</small></a>
+<nav aria-label="Sections" class="site-nav">
+<a href="../../">Tank index</a>
+<a href="../../epoca/primera-guerra-mundial/">1916–1918</a>
+<a href="../../epoca/entreguerras/">Interwar years</a>
+<a href="../../epoca/segunda-guerra-mundial/">1939–1945</a>
+<a href="../../epoca/guerra-fria/">Cold War</a>
+<a href="../../pais/">By country</a>
+<a href="../../prototipos/">Prototypes</a>
+<a aria-current="page" href="../../articulos/">Articles</a>
+<a href="../../herramientas/">Comparator and game</a>
+<a href="../../quienes-somos/">About</a>
+</nav>
+</div>
+</header>
+<main class="wrap"><article class="plain wide field-article"><div class="crumbs"><a href="../../">Home</a> / <a href="../../articulos/">Field notes</a></div><span class="kicker">Interactive field note</span><h1>The armour geometry lab</h1><p class="lead">Move the plate. Change the angle. See what sloped armour geometry actually means.</p><p class="fecha">PulsaStart editorial · Updated <time datetime="2026-11-27">27 November 2026</time></p>
+<h2>A thicker path is not a penetration prediction</h2>
+<p>This original diagram shows one geometric idea: a straight line crosses more material when it meets a flat plate obliquely. Change the thickness and the angle to see the path change. The model is an ideal slab, not a particular tank.</p>
+<div class="lab" id="armour-lab"><div class="lab-controls"><label for="plate">Plate thickness <output for="plate" id="plate-label">45 mm</output></label><input id="plate" max="150" min="10" step="1" type="range" value="45"/><label for="angle">Angle from the plate normal <output for="angle" id="angle-label">60°</output></label><input id="angle" max="75" min="0" step="1" type="range" value="60"/><div class="botones"><button class="chip" data-angle="0" type="button">Straight on</button><button class="chip" data-angle="45" type="button">45°</button><button class="chip" data-angle="60" type="button">60°</button></div><p aria-live="polite" class="lab-result"><output id="path">90.0 mm</output><span>Geometric path through the plate</span></p><p id="multiple">2.00 × the physical thickness</p></div><figure><svg aria-labelledby="diagram-title diagram-desc" role="img" viewbox="0 0 520 330"><title id="diagram-title">Path through an angled plate</title><desc id="diagram-desc">A horizontal line crosses a sloped plate. The highlighted segment is the path inside the material.</desc><defs><pattern height="10" id="hatch" patternunits="userSpaceOnUse" width="10"><path d="M0 10L10 0" opacity=".2" stroke="currentColor"></path></pattern></defs><polygon fill="url(#hatch)" id="slab" points="205,290 250,290 320,40 275,40" stroke="currentColor" stroke-width="2"></polygon><path d="M30 165H490" stroke="currentColor" stroke-dasharray="7 7" stroke-width="2"></path><path d="M215 165H305" id="inside" stroke="#ba5b23" stroke-width="8"></path><path d="M260 165L315 70" id="normal" stroke="currentColor" stroke-width="2"></path><text fill="currentColor" font-size="15" x="25" y="145">Straight path →</text><text fill="currentColor" font-size="14" x="20" y="310">Orange: distance inside the plate</text></svg><figcaption>Original schematic. Plate extent is cropped; dimensions use an illustrative scale.</figcaption></figure></div>
+<noscript><p class="note">The sliders require JavaScript. The default example is 45 mm at 60°: 45 ÷ cos(60°) = 90 mm. The examples below remain available.</p></noscript>
+<h2>The calculation</h2><p><b>Path length = physical thickness ÷ cos(angle).</b> The angle is measured between the path and the plate normal, a line perpendicular to the surface. A zero-degree angle is a straight-on crossing, so the path equals the thickness.</p>
+<div class="tabla-scroll"><table class="specs"><caption>Worked examples for a 45 mm ideal plate</caption><thead><tr><th scope="col">Angle from normal</th><th scope="col">Path length</th><th scope="col">Multiplier</th></tr></thead><tbody><tr><td>0°</td><td>45.0 mm</td><td>1.00×</td></tr><tr><td>45°</td><td>63.6 mm</td><td>1.41×</td></tr><tr><td>60°</td><td>90.0 mm</td><td>2.00×</td></tr></tbody></table></div>
+<h2>What this teaches — and where it stops</h2><p>Two plates with the same physical thickness can present different geometric paths. That is the lesson. The model contains no material properties, projectile behaviour, velocity, joints or manufacturing details. It cannot answer whether armour will be penetrated, or turn a historical specification into an equivalent thickness against a real weapon.</p><p>The angle is capped at 75° to keep the illustration readable. The formula grows rapidly near 90°, where an ideal line becomes parallel to an infinitely extended plate. That mathematical limit is another reason not to treat this drawing as a model of a complete vehicle.</p>
+<h2>Try a prediction first</h2><p>Before moving a slider, predict the result of doubling thickness while keeping the angle fixed. Then test it. Next keep the thickness fixed and change the angle from 30° to 60°. The path will not simply double because the angle has doubled: the relationship uses a cosine, not a straight-line multiplier.</p>
+<p>For the broader reading method, see <a href="../../articulos/reading-tank-specifications/">how to read tank specifications</a>. All values here are calculated locally in your browser. No inputs are stored or sent anywhere.</p>
+<aside class="reading-next"><h2>Keep exploring</h2><a href="../../articulos/reading-tank-specifications/">How to read a tank specification</a> · <a href="../../herramientas/armour-lab/">Try the armour geometry lab</a> · <a href="../../articulos/">All field notes</a></aside></article></main>
+<footer class="site-foot">
+<div class="wrap">
+<p>PulsaStart · Tank Field Guide. Photographs are credited in each profile with their author, licence and source.</p>
+<nav aria-label="Information">
+<a href="../../novedades/">News</a>
+<a href="../../quienes-somos/">About</a>
+<a href="../../aviso-legal/">Legal notice</a>
+<a href="../../privacidad/">Privacy and cookies</a>
+<a href="mailto:tatifray835@gmail.com">Contact</a>
+</nav>
+</div>
+</footer>
+<script defer="" src="../../herramientas/armour-lab.js"></script></body>
+</html>
+

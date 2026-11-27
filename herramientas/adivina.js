@@ -21,7 +21,7 @@
   }
   const hoy = new Date();
   const diaNum = Math.floor(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) / 86400000);
-  const diaTexto = hoy.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+  const diaTexto = hoy.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
 
   function ronda(rnd) {
     const correcto = lista[Math.floor(rnd() * lista.length)];
@@ -44,19 +44,19 @@
 
   function mostrarStats() {
     const pct = guardado.jugadas ? Math.round(100 * guardado.aciertos / guardado.jugadas) : 0;
-    $('stats').innerHTML = `<div><strong>${guardado.jugadas}</strong><span>Retos jugados</span></div>
-      <div><strong>${pct} %</strong><span>Aciertos</span></div>
-      <div><strong>${guardado.racha}</strong><span>Racha actual</span></div>
-      <div><strong>${guardado.mejor}</strong><span>Mejor racha</span></div>`;
+    $('stats').innerHTML = `<div><strong>${guardado.jugadas}</strong><span>Rounds played</span></div>
+      <div><strong>${pct} %</strong><span>Correct answers</span></div>
+      <div><strong>${guardado.racha}</strong><span>Current streak</span></div>
+      <div><strong>${guardado.mejor}</strong><span>Best streak</span></div>`;
   }
 
   function empezar(nuevoModo) {
     modo = nuevoModo;
     actual = modo === 'diario' ? ronda(azar(diaNum * 7919)) : ronda(Math.random);
     const t = actual.correcto;
-    $('titulo-ronda').textContent = modo === 'diario' ? `Reto del día · ${diaTexto}` : 'Práctica libre';
-    $('foto').innerHTML = `<img src="../../img/${t.slug}.jpg" alt="Fotografía del tanque que hay que adivinar" width="${t.w}" height="${t.h}">`;
-    $('pista').textContent = `Pista: ${t.tipo.toLowerCase()} · ${datos.epocas.find(e => e.clave === t.epoca).nombre}`;
+    $('titulo-ronda').textContent = modo === 'diario' ? `Daily challenge · ${diaTexto}` : 'Practice round';
+    $('foto').innerHTML = `<img src="../../img/${t.slug}.jpg" alt="Photograph of the tank to identify" width="${t.w}" height="${t.h}">`;
+    $('pista').textContent = `Hint: ${t.tipo.toLowerCase()} · ${datos.epocas.find(e => e.clave === t.epoca).nombre}`;
     $('mensaje').innerHTML = '';
     $('opciones').innerHTML = actual.opciones.map(o => `<button type="button" class="chip opcion" data-slug="${o.slug}">${esc(o.nombre)}</button>`).join('');
     const yaJugado = modo === 'diario' && guardado.ultimoDia === diaNum;
@@ -83,7 +83,7 @@
       guardar();
       mostrarStats();
     }
-    $('mensaje').innerHTML = `<p class="note"><b>${acierto ? '¡Correcto!' : 'No era ese.'}</b> Era el <a href="../../tanques/${t.slug}/">${esc(t.nombre)}</a>, ${esc(t.tipo.toLowerCase())} de ${esc(t.nacion)} (${t.anio}). ${modo === 'diario' ? 'Mañana habrá un tanque nuevo.' : ''}</p>`;
+    $('mensaje').innerHTML = `<p class="note"><b>${acierto ? 'Correct!' : 'Not this time.'}</b> The answer was <a href="../../tanques/${t.slug}/">${esc(t.nombre)}</a>, ${esc(t.tipo.toLowerCase())} from ${esc(t.nacion)} (${t.anio}). ${modo === 'diario' ? 'A new tank arrives tomorrow.' : ''}</p>`;
   }
 
   function responder(boton) {

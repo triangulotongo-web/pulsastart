@@ -1,0 +1,456 @@
+[
+ {
+  "slug": "fiat-2000",
+  "q": "Fiat 2000",
+  "prototipo": true,
+  "nombre": "Fiat 2000",
+  "nacion": "Italia",
+  "epoca": "gm1",
+  "tipo": "Carro pesado",
+  "anio": 1918,
+  "resumen": "El primer carro de combate italiano: una mole de 40 toneladas con diez tripulantes y una torreta giratoria, de la que solo se construyeron dos ejemplares.",
+  "ficha": {
+   "Origen": "Italia",
+   "Construidos": "2, en 1918",
+   "Peso": "Unas 40 t",
+   "Longitud": "7,4 m",
+   "Anchura": "3,1 m",
+   "Altura": "3,81 m",
+   "Tripulación": "10",
+   "Blindaje": "15–20 mm",
+   "Armamento principal": "Cañón de 65 mm en una torreta giratoria",
+   "Armamento secundario": "Varias ametralladoras repartidas por el casco",
+   "Motor": "Fiat A12 de aviación, de 6 cilindros, gasolina",
+   "Velocidad máxima": "6 km/h",
+   "Autonomía": "75 km"
+  },
+  "historia": [
+   "En 1916 la empresa Fiat inició por su cuenta el diseño de un carro pesado para el ejército italiano, que combatía en el frente de los Alpes. El primer ejemplar se terminó en 1917 y el segundo en 1918.",
+   "El terreno montañoso del frente italiano, poco adecuado para carros, y el final de la guerra hicieron que el proyecto no pasara de esos dos ejemplares."
+  ],
+  "diseno": [
+   "Era un vehículo enorme, con el casco sobre las orugas y un motor de avión. Fue uno de los primeros carros con el arma principal en una torreta giratoria, situada en lo alto del casco, y llevaba además ametralladoras alrededor para cubrir todas las direcciones.",
+   "Hacían falta diez hombres para manejarlo. Con más de 40 toneladas y una velocidad de 6 km/h, resultaba tan lento como los primeros carros británicos."
+  ],
+  "servicio": [
+   "En 1919 uno de los dos ejemplares se envió a Libia, junto a varios Renault FT, para combatir a las tribus locales. Su lentitud lo hacía inútil frente a un enemigo que se movía con rapidez.",
+   "Fue sustituido por el Renault FT y por su versión italiana, el Fiat 3000, aunque según algunas fuentes siguió en servicio hasta 1934."
+  ],
+  "juego": "Fiat 2000"
+ },
+ {
+  "slug": "bob-semple",
+  "q": "Bob Semple tank",
+  "prototipo": true,
+  "nombre": "Bob Semple",
+  "nacion": "Nueva Zelanda",
+  "epoca": "gm2",
+  "tipo": "Carro improvisado",
+  "anio": 1941,
+  "resumen": "Un carro improvisado en Nueva Zelanda sobre un tractor de orugas, con planchas de acero ondulado y seis ametralladoras, cuando el país temía quedarse indefenso.",
+  "ficha": {
+   "Origen": "Nueva Zelanda",
+   "Construidos": "Unos pocos ejemplares, entre 1940 y 1941",
+   "Peso": "25,4 t",
+   "Longitud": "4,20 m",
+   "Anchura": "3,30 m",
+   "Altura": "3,65 m",
+   "Tripulación": "6–8",
+   "Armamento principal": "6 ametralladoras ligeras Bren",
+   "Motor": "Diésel de 6 cilindros del tractor",
+   "Velocidad máxima": "24 km/h",
+   "Autonomía": "160 km"
+  },
+  "historia": [
+   "En 1940, con las fuerzas neozelandesas en Europa y África y la amenaza de una guerra con Japón, Nueva Zelanda no tenía carros ni podía conseguirlos. El ministro de Obras Públicas, Bob Semple, impulsó la construcción de un vehículo blindado con los medios del país.",
+   "Se hizo sobre tractores de orugas Caterpillar D8, de los que había muchos en el país, y se construyeron unos pocos ejemplares sin planos formales."
+  ],
+  "diseno": [
+   "El tractor se cubrió con una gran caja rectangular de chapa ondulada, montada sobre el chasis. Llevaba seis ametralladoras en varias direcciones y una tripulación numerosa.",
+   "El vehículo era muy alto, su caja de cambios de tractor obligaba a detenerse para cambiar de marcha y el motor transmitía tantas vibraciones que era casi imposible disparar con precisión en marcha."
+  ],
+  "servicio": [
+   "Nunca entró en combate ni se fabricó en serie. Se presentó al público como prueba de que el país podía defenderse, pero el ejército lo consideró inservible, y en cuanto llegaron carros estadounidenses y británicos se abandonó.",
+   "Hoy se le recuerda como uno de los carros más extraños de la guerra."
+  ],
+  "juego": "Bob Semple Tank"
+ },
+ {
+  "slug": "kugelpanzer",
+  "q": "Kugelpanzer",
+  "prototipo": true,
+  "nombre": "Kugelpanzer",
+  "nacion": "Alemania",
+  "epoca": "gm2",
+  "tipo": "Vehículo experimental",
+  "anio": 1945,
+  "resumen": "Un vehículo esférico de un solo tripulante, encontrado por los soviéticos en 1945, del que se sabe muy poco y cuya función sigue sin estar clara.",
+  "ficha": {
+   "Origen": "Alemania",
+   "Construidos": "1 conocido",
+   "Peso": "1,8 t",
+   "Longitud": "1,7 m",
+   "Altura": "1,5 m",
+   "Tripulación": "1",
+   "Blindaje": "5 mm",
+   "Motor": "Monocilíndrico de dos tiempos"
+  },
+  "historia": [
+   "El único Kugelpanzer conocido fue capturado por el Ejército Rojo en 1945; según algunas fuentes, en el campo de pruebas alemán de Kummersdorf. No se han hallado planos ni documentos que expliquen su origen.",
+   "Se trasladó a la Unión Soviética para estudiarlo y se conserva en el museo de blindados de Kúbinka."
+  ],
+  "diseno": [
+   "Es una esfera de chapa de unos 5 mm, con dos grandes ruedas a los lados y una pequeña rueda de cola para mantener el equilibrio. El único tripulante va dentro, con una ranura de observación.",
+   "No se sabe con certeza para qué servía. Por su forma y su blindaje ligero se ha supuesto que era un puesto móvil de observación, pero no hay prueba documental."
+  ],
+  "servicio": [
+   "No hay constancia de que se empleara en combate. Es uno de los vehículos más enigmáticos de la Segunda Guerra Mundial."
+  ],
+  "juego": "Kugelpanzer"
+ },
+ {
+  "slug": "smk",
+  "q": "SMK tank",
+  "prototipo": true,
+  "nombre": "SMK",
+  "nacion": "Unión Soviética",
+  "epoca": "ew",
+  "tipo": "Prototipo de carro pesado",
+  "anio": 1939,
+  "resumen": "Un carro pesado soviético de dos torretas, probado en combate en la guerra contra Finlandia, cuyo fracaso abrió paso al KV-1.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Construidos": "1, en 1939",
+   "Peso": "55 t",
+   "Longitud": "8,75 m",
+   "Anchura": "3,36 m",
+   "Altura": "3,35 m",
+   "Tripulación": "7",
+   "Blindaje": "20–60 mm",
+   "Armamento principal": "Cañón L-11 de 76,2 mm en la torreta trasera y cañón de 45 mm en la delantera",
+   "Motor": "GAM-34BT, gasolina",
+   "Potencia": "850 CV",
+   "Velocidad máxima": "35 km/h",
+   "Autonomía": "220 km"
+  },
+  "historia": [
+   "En 1938 la Unión Soviética pidió un sustituto para el carro de cinco torretas T-35. La fábrica Kírov de Leningrado diseñó el SMK, siglas de Serguéi Mirónovich Kírov, un dirigente comunista asesinado en 1934. Al mismo tiempo, el mismo equipo desarrolló por su cuenta un carro de una sola torreta, el futuro KV.",
+   "Se construyó un único prototipo en 1939."
+  ],
+  "diseno": [
+   "Tenía dos torretas en línea, una más alta que la otra: la delantera con un cañón de 45 mm y la trasera con uno de 76 mm. El blindaje, de hasta 60 mm, era muy grueso para su época, y empleaba suspensión de barras de torsión.",
+   "Era largo, pesado y difícil de mandar, como todos los carros de varias torretas."
+  ],
+  "servicio": [
+   "En diciembre de 1939 se envió al frente en la guerra contra Finlandia, junto a los prototipos del KV y del T-100. Durante un ataque contra la línea Mannerheim pisó una mina que lo inmovilizó y tuvo que ser abandonado. No pudo recuperarse hasta la primavera.",
+   "La prueba convenció al mando de que el carro de una sola torreta era mejor. El KV se aceptó para la producción y el SMK quedó como prototipo. Se conserva en Kúbinka."
+  ],
+  "juego": "SMK"
+ },
+ {
+  "slug": "matilda-i",
+  "q": "Matilda I (tank)",
+  "nombre": "Matilda I",
+  "nacion": "Reino Unido",
+  "epoca": "ew",
+  "tipo": "Carro de infantería",
+  "anio": 1938,
+  "resumen": "Un carro de infantería británico pequeño y muy blindado, armado solo con una ametralladora, que combatió en Francia en 1940.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Producción": "1937–1940",
+   "Producidos": "140",
+   "Peso": "11,2 t",
+   "Longitud": "4,85 m",
+   "Anchura": "2,28 m",
+   "Altura": "1,86 m",
+   "Tripulación": "2",
+   "Blindaje": "10–60 mm",
+   "Armamento principal": "Ametralladora Vickers de 7,7 mm o de 12,7 mm",
+   "Motor": "Ford V8 de automóvil, gasolina",
+   "Potencia": "70 CV",
+   "Velocidad máxima": "13 km/h",
+   "Autonomía": "130 km"
+  },
+  "historia": [
+   "A mediados de los años treinta el Reino Unido quería carros de infantería muy protegidos que acompañaran a los soldados en el ataque, pero con poco dinero. Vickers diseñó el A11, un carro pequeño y barato capaz de resistir los cañones contracarro de la época.",
+   "Se fabricaron 140 entre 1937 y 1940. El nombre Matilda se le aplicó después y pasó también a su sucesor, el Matilda II."
+  ],
+  "diseno": [
+   "Su blindaje frontal de 60 mm era muy superior al de los carros alemanes de 1940. Para mantenerlo barato se usó un motor de automóvil y una sola ametralladora en una torreta pequeña, manejada por el jefe de carro.",
+   "No tenía cañón, de modo que no podía enfrentarse a otros carros, y su velocidad no pasaba de 13 km/h."
+  ],
+  "servicio": [
+   "Los Matilda I del cuerpo expedicionario británico combatieron en Francia en 1940. En el contraataque de Arras, el 21 de mayo, junto a los Matilda II, resistieron el fuego de los cañones contracarro alemanes.",
+   "Casi todos se perdieron en Francia. Los que quedaron en el Reino Unido se usaron para instrucción."
+  ],
+  "juego": "Matilda I (A11)"
+ },
+ {
+  "slug": "covenanter",
+  "q": "Covenanter tank",
+  "nombre": "Covenanter",
+  "nacion": "Reino Unido",
+  "epoca": "gm2",
+  "tipo": "Carro de crucero",
+  "anio": 1940,
+  "resumen": "Un carro de crucero británico fabricado en casi 1.800 unidades que nunca combatió con el ejército británico por sus graves problemas de refrigeración.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Producción": "1939–1943",
+   "Producidos": "1.771",
+   "Peso": "18,3 t",
+   "Tripulación": "4",
+   "Armamento principal": "Cañón de 2 libras (40 mm)",
+   "Motor": "Meadows de 12 cilindros opuestos, gasolina",
+   "Potencia": "340 CV",
+   "Velocidad máxima": "48 km/h",
+   "Autonomía": "160 km"
+  },
+  "historia": [
+   "El Covenanter, designado Cruiser Mark V, se diseñó a finales de los años treinta como carro de crucero rápido y bajo. Por la urgencia de la guerra se encargó en serie directamente desde los planos, sin probar a fondo un prototipo.",
+   "Se fabricaron 1.771 entre 1939 y 1943."
+  ],
+  "diseno": [
+   "Para mantener el casco muy bajo, el motor se colocó detrás y los radiadores delante, junto al conductor, unidos por largos conductos. El sistema nunca funcionó bien: el motor se recalentaba con frecuencia y el compartimento de la tripulación también.",
+   "El resto del carro, con suspensión Christie y el cañón de 2 libras, era similar al del Crusader."
+  ],
+  "servicio": [
+   "Las modificaciones no resolvieron el problema de la refrigeración, y el ejército lo declaró obsoleto sin enviarlo al frente. Se usó para instruir a las unidades acorazadas en el Reino Unido, incluidas la División Acorazada de la Guardia y la 1.ª División Acorazada polaca, que lo cambiaron por otros carros antes de entrar en combate.",
+   "Solo la versión lanzapuentes llegó al frente: con las divisiones británica y polaca en Bélgica y los Países Bajos en 1944, y con los australianos en Bougainville y Balikpapan en 1945."
+  ],
+  "juego": "Cruiser Mk V Covenanter"
+ },
+ {
+  "slug": "char-d2",
+  "q": "Char D2",
+  "nombre": "Char D2",
+  "nacion": "Francia",
+  "epoca": "ew",
+  "tipo": "Carro medio",
+  "anio": 1936,
+  "resumen": "Un carro medio francés fabricado en solo cien unidades, recordado por haber formado parte del regimiento que mandó Charles de Gaulle.",
+  "ficha": {
+   "Origen": "Francia",
+   "Producción": "1936–1940",
+   "Producidos": "100",
+   "Peso": "19,75 t",
+   "Longitud": "5,46 m",
+   "Anchura": "2,22 m",
+   "Altura": "2,66 m",
+   "Tripulación": "3",
+   "Blindaje": "40 mm",
+   "Armamento principal": "Cañón SA 34 de 47 mm; SA 35 en los últimos",
+   "Motor": "Renault de 6 cilindros, gasolina",
+   "Potencia": "150 CV",
+   "Velocidad máxima": "23 km/h",
+   "Autonomía": "100 km"
+  },
+  "historia": [
+   "El D2 nació en los años veinte como evolución de un carro ligero de Renault, y se desarrolló durante muchos años antes de entrar en producción en 1936. Se fabricaron 100, en dos series."
+  ],
+  "diseno": [
+   "Tenía una torreta de fundición con un cañón de 47 mm y un blindaje de 40 mm, suficiente frente a los cañones contracarro de mediados de los años treinta. Contaba con radio, poco habitual en los carros franceses de la época.",
+   "Era lento y su mecánica dio muchos problemas. La torreta, como en casi todos los carros franceses, era para un solo hombre."
+  ],
+  "servicio": [
+   "En abril de 1937 el D2 llegó al 507.º regimiento de carros, una unidad de élite con base en Metz, y desde septiembre de ese año lo mandó el coronel Charles de Gaulle, que lo utilizó para ensayar sus ideas sobre el empleo de carros y las comunicaciones por radio.",
+   "En mayo y junio de 1940 los D2 combatieron contra la invasión alemana, y la mayoría se perdió."
+  ],
+  "juego": "Renault D2"
+ },
+ {
+  "slug": "fcm-36",
+  "q": "FCM 36",
+  "nombre": "FCM 36",
+  "nacion": "Francia",
+  "epoca": "ew",
+  "tipo": "Carro ligero de infantería",
+  "anio": 1938,
+  "resumen": "Un carro ligero francés muy moderno en su construcción, soldado, con blindaje inclinado y motor diésel, pero lento y con un cañón anticuado.",
+  "ficha": {
+   "Origen": "Francia",
+   "Producción": "1938–1939",
+   "Producidos": "100",
+   "Peso": "12,35 t",
+   "Longitud": "4,46 m",
+   "Anchura": "2,14 m",
+   "Altura": "2,20 m",
+   "Tripulación": "2",
+   "Blindaje": "40 mm",
+   "Armamento principal": "Cañón SA 18 de 37 mm",
+   "Motor": "Berliet V4, diésel",
+   "Potencia": "91 CV",
+   "Velocidad máxima": "24 km/h",
+   "Autonomía": "225 km"
+  },
+  "historia": [
+   "El FCM 36 compitió en el mismo concurso que el Renault R35 y el Hotchkiss H35 para un carro de acompañamiento de la infantería. Lo diseñó la empresa Forges et Chantiers de la Méditerranée, un astillero de Tolón que ya había construido los carros gigantes Char 2C.",
+   "Era caro, y el ejército solo encargó 100, entregados entre 1938 y 1939."
+  ],
+  "diseno": [
+   "Fue uno de los primeros carros del mundo con el casco y la torreta soldados y con todas las planchas inclinadas, una técnica que el astillero conocía por la construcción naval. Llevaba un motor diésel, que le daba gran autonomía y reducía el riesgo de incendio.",
+   "Como el R35, tenía dos tripulantes y el viejo cañón corto de 37 mm, inútil contra otros carros, y avanzaba a la velocidad de la infantería."
+  ],
+  "servicio": [
+   "En 1940 equipó a una agrupación de dos batallones que contraatacó, sin éxito, la ruptura alemana de Sedán. Su blindaje resistió bien a los cañones contracarro alemanes de 37 mm.",
+   "Alemania transformó algunos de los capturados en cazacarros y en obuses autopropulsados."
+  ],
+  "juego": "FCM 36"
+ },
+ {
+  "slug": "brummbar",
+  "q": "Brummbär",
+  "nombre": "Sturmpanzer IV «Brummbär»",
+  "nacion": "Alemania",
+  "epoca": "gm2",
+  "tipo": "Obús de asalto",
+  "anio": 1943,
+  "resumen": "Un obús de 150 mm en una casamata muy blindada sobre el chasis del Panzer IV, pensado para destruir edificios y fortificaciones en el combate urbano.",
+  "ficha": {
+   "Origen": "Alemania",
+   "Producción": "1943–1945",
+   "Producidos": "306",
+   "Peso": "28,2 t",
+   "Longitud": "5,93 m",
+   "Anchura": "2,88 m",
+   "Altura": "2,52 m",
+   "Tripulación": "5",
+   "Blindaje": "100 mm en el frontal",
+   "Armamento principal": "Obús StuH 43 L/12 de 15 cm",
+   "Motor": "Maybach HL 120 TRM V12, gasolina",
+   "Potencia": "300 CV",
+   "Velocidad máxima": "40 km/h en carretera",
+   "Autonomía": "210 km en carretera"
+  },
+  "historia": [
+   "La batalla de Stalingrado mostró la necesidad de un vehículo blindado capaz de destruir edificios fortificados a corta distancia sin exponerse. Se diseñó una casamata con un obús de infantería de 150 mm sobre el chasis del Panzer IV.",
+   "Se fabricaron 306 entre 1943 y 1945. El apodo «Brummbär», oso gruñón, se lo dieron los aliados; los alemanes lo llamaban Sturmpanzer IV."
+  ],
+  "diseno": [
+   "El frontal de la casamata tenía 100 mm de blindaje inclinado, para acercarse a las posiciones enemigas bajo fuego. El obús, corto, disparaba un proyectil explosivo muy pesado.",
+   "Todo ese peso en la parte delantera sobrecargaba la suspensión y la transmisión del Panzer IV, que se averiaban con frecuencia. Las primeras series no tenían ametralladora para defenderse de la infantería."
+  ],
+  "servicio": [
+   "Se estrenó en la batalla de Kursk en 1943 y combatió después en Italia, en Normandía, en el levantamiento de Varsovia y en el frente oriental.",
+   "Fue uno de los vehículos alemanes más eficaces en la lucha urbana."
+  ],
+  "juego": "Sturmpanzer IV «Brummbär»"
+ },
+ {
+  "slug": "t-18",
+  "q": "T-18 tank",
+  "nombre": "T-18 (MS-1)",
+  "nacion": "Unión Soviética",
+  "epoca": "ew",
+  "tipo": "Carro ligero",
+  "anio": 1928,
+  "resumen": "El primer carro de combate fabricado en serie en la Unión Soviética, desarrollado a partir del Renault FT francés.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Producción": "1928–1931",
+   "Producidos": "Unos 960",
+   "Peso": "5,9 t",
+   "Longitud": "4,38 m",
+   "Anchura": "1,76 m",
+   "Altura": "2,10 m",
+   "Tripulación": "2",
+   "Blindaje": "6–16 mm",
+   "Armamento principal": "Cañón de 37 mm",
+   "Armamento secundario": "Ametralladora",
+   "Motor": "T-18 de 4 cilindros, gasolina",
+   "Potencia": "35 CV",
+   "Velocidad máxima": "17 km/h",
+   "Autonomía": "50 km"
+  },
+  "historia": [
+   "Tras la guerra civil, el Ejército Rojo solo tenía un puñado de carros capturados, en su mayoría Renault FT. A mediados de los años veinte se encargó un carro de acompañamiento de la infantería basado en el FT pero mejorado, que recibió los nombres de T-18 y MS-1, «pequeño de escolta».",
+   "Se fabricaron unos 960 entre 1928 y 1931 en la fábrica Bolchevique de Leningrado."
+  ],
+  "diseno": [
+   "Era más pequeño y algo más rápido que el FT, con el motor colocado en posición transversal y una suspensión más moderna. Llevaba un cañón de 37 mm y una ametralladora en la torreta.",
+   "Pronto quedó superado por los carros que la Unión Soviética compró en el extranjero, como el Vickers de 6 toneladas, del que derivó el T-26."
+  ],
+  "servicio": [
+   "Su primer combate fue en 1929, en el conflicto con China por el ferrocarril del Este de China, donde una compañía experimental de T-18 apoyó a la infantería soviética.",
+   "En los años treinta quedó superado por el T-26 y pasó a instrucción y a otros usos secundarios."
+  ],
+  "juego": "T-18 (MS-1)"
+ },
+ {
+  "slug": "neubaufahrzeug",
+  "q": "Neubaufahrzeug",
+  "prototipo": true,
+  "nombre": "Neubaufahrzeug",
+  "nacion": "Alemania",
+  "epoca": "ew",
+  "tipo": "Prototipo de carro pesado",
+  "anio": 1934,
+  "resumen": "Un carro alemán de tres torretas del que se construyeron cinco ejemplares, más útil para la propaganda que para el combate.",
+  "ficha": {
+   "Origen": "Alemania",
+   "Construidos": "5, entre 1934 y 1936",
+   "Peso": "23,4 t",
+   "Longitud": "6,65 m",
+   "Anchura": "2,90 m",
+   "Altura": "2,90 m",
+   "Tripulación": "6",
+   "Armamento principal": "Cañón KwK 37 de 7,5 cm y cañón de 37 mm en la torreta principal",
+   "Armamento secundario": "Ametralladoras en dos torretas pequeñas",
+   "Motor": "BMW de 6 cilindros, gasolina",
+   "Potencia": "290 CV",
+   "Velocidad máxima": "30 km/h",
+   "Autonomía": "120 km en carretera"
+  },
+  "historia": [
+   "A principios de los años treinta, todavía bajo las limitaciones del Tratado de Versalles, Alemania encargó un carro medio de varias torretas, siguiendo la moda internacional de la época. Su nombre significa simplemente «vehículo de nueva construcción».",
+   "Se construyeron dos prototipos de acero dulce y tres de acero blindado. La idea se abandonó en favor del Panzer III y el Panzer IV."
+  ],
+  "diseno": [
+   "La torreta principal llevaba dos cañones, uno de 75 mm y otro de 37 mm, y delante y detrás se situaban dos torretas pequeñas con ametralladoras. El blindaje era fino y el conjunto, difícil de mandar.",
+   "Muchas de sus ideas, como el cañón corto de 75 mm, pasaron al Panzer IV."
+  ],
+  "servicio": [
+   "En 1940 tres ejemplares se enviaron a Noruega con un batallón formado para la invasión. Su presencia se aprovechó para la propaganda, que los presentó como prueba de que Alemania tenía carros pesados.",
+   "Ninguno sobrevivió a la guerra: los que quedaban se mandaron desguazar en 1941."
+  ],
+  "juego": "Neubaufahrzeug"
+ },
+ {
+  "slug": "t95-medium",
+  "q": "T95 medium tank",
+  "prototipo": true,
+  "nombre": "T95",
+  "nacion": "Estados Unidos",
+  "epoca": "gf",
+  "tipo": "Prototipo de carro medio",
+  "anio": 1955,
+  "resumen": "Un carro estadounidense experimental de los años cincuenta con blindaje de sílice, cañón de ánima lisa y telémetro óptico avanzado, que nunca llegó a fabricarse.",
+  "ficha": {
+   "Origen": "Estados Unidos",
+   "Desarrollo": "1951–1959",
+   "Peso": "38,2 t",
+   "Longitud": "10,18 m",
+   "Anchura": "3,15 m",
+   "Altura": "2,85 m",
+   "Tripulación": "4",
+   "Blindaje": "Acero fundido con sílice fundida embebida",
+   "Armamento principal": "Cañón de ánima lisa T208 de 90 mm (T95E2); cañón de 105 mm (T95E4)",
+   "Motor": "De gasolina; después, diésel",
+   "Potencia": "Desde 550 CV",
+   "Velocidad máxima": "56 km/h"
+  },
+  "historia": [
+   "En los años cincuenta Estados Unidos estudió un carro medio completamente nuevo para sustituir a los Patton. El programa T95 probó varias tecnologías avanzadas a la vez, con varios prototipos y versiones.",
+   "Ninguna llegó a producción. En 1959 se decidió adoptar una solución más sencilla, el M60, derivado del M48, y el T95 se canceló."
+  ],
+  "diseno": [
+   "Fue uno de los primeros carros con blindaje compuesto: piezas de sílice fundida, un material vítreo, embebidas en el acero de fundición, para mejorar la protección contra las cargas huecas. Algunas versiones llevaban un cañón de ánima lisa de alta velocidad y un telémetro óptico experimental muy preciso.",
+   "Las nuevas tecnologías no estaban maduras y resultaban caras de fabricar."
+  ],
+  "servicio": [
+   "Nunca entró en servicio. Varias de las ideas probadas reaparecieron décadas después en los carros occidentales, como el blindaje compuesto y el cañón de ánima lisa."
+  ],
+  "juego": "T95"
+ }
+]

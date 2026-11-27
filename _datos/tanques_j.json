@@ -1,0 +1,21 @@
+[
+{
+ "slug": "bt-7", "q": "BT-7", "nombre": "BT-7", "nacion": "Unión Soviética", "epoca": "ew", "tipo": "Carro rápido", "anio": 1935,
+ "resumen": "El último de los carros rápidos soviéticos, capaz de rodar sobre orugas o sobre sus propias ruedas, y antecesor directo del T-34.",
+ "ficha": {"Origen": "Unión Soviética", "Producción": "1935–1940", "Producidos": "5.753 (4.821 BT-7, 779 BT-7M y 153 de apoyo artillero)", "Peso": "13,9 t", "Longitud": "5,66 m", "Anchura": "2,29 m", "Altura": "2,42 m", "Tripulación": "3", "Armamento principal": "Cañón 20-K de 45 mm", "Motor": "Mikulin M-17T V12, gasolina", "Potencia": "450 CV", "Velocidad máxima": "Hasta 72 km/h en carretera", "Autonomía": "250 km en carretera"},
+ "historia": ["A principios de los años treinta, la Unión Soviética compró en Estados Unidos dos prototipos del ingeniero Walter Christie, con una suspensión de grandes ruedas y muelles que permitía velocidades entonces insólitas. De ellos nació la serie BT, iniciales de «carro rápido» en ruso.", "El BT-7, fabricado en Járkov desde 1935, fue la versión definitiva, con el casco soldado y un motor nuevo. Se construyeron 5.753, incluida la variante BT-7M con motor diésel."],
+ "diseno": ["Como todos los carros de Christie, podía quitarse las orugas y circular por carretera sobre sus ruedas, con las delanteras orientables como en un automóvil. Así alcanzaba velocidades muy altas en las marchas largas. Con un motor de aviación de 450 CV para menos de 14 toneladas, era el carro más rápido de su tiempo.", "Su cañón de 45 mm era el mismo del T-26, suficiente contra cualquier carro de los años treinta. El blindaje, en cambio, era muy fino, y el motor de gasolina se incendiaba con facilidad. El BT-7M adoptó el diésel V-2, el mismo que después llevaría el T-34."],
+ "servicio": ["En 1939 fue decisivo en la batalla de Jaljin Gol, donde las brigadas de carros rápidos envolvieron a las fuerzas japonesas en Mongolia. Participó también en la ocupación de Polonia oriental y en la guerra contra Finlandia.", "En 1941 era, con el T-26, la base de las fuerzas acorazadas soviéticas. La mayoría se perdió en los primeros meses de la invasión alemana. La experiencia con los BT, y sus limitaciones, guiaron a la misma fábrica en el diseño del T-34."],
+ "juego": "BT-7 y BT-7A"
+},
+{
+ "slug": "fv4005", "q": "FV4005", "prototipo": true, "nombre": "FV4005", "nacion": "Reino Unido", "epoca": "gf", "tipo": "Prototipo de cazacarros pesado", "anio": 1955,
+ "resumen": "Un cañón de 183 mm, uno de los mayores montados nunca en un vehículo de este tipo, sobre el casco de un Centurion: la respuesta de urgencia británica a los carros pesados soviéticos.",
+ "ficha": {"Origen": "Reino Unido", "Desarrollo": "1951–1957", "Construidos": "Prototipos de dos fases; se conserva uno de la segunda", "Base": "Casco del carro Centurion", "Armamento principal": "Cañón L4 de 183 mm"},
+ "historia": ["A principios de los años cincuenta, el ejército británico buscaba un arma capaz de destruir con seguridad los carros pesados soviéticos, como el IS-3. Se optó por un cañón de 183 mm, derivado de un obús pesado de artillería, que debía ir en un carro nuevo, el FV215.", "Como ese carro tardaría años, en 1951 o 1952 se inició un proyecto provisional para montar el cañón cuanto antes sobre el casco de un Centurion. Ese proyecto fue el FV4005."],
+ "diseno": ["La primera fase, usada para las pruebas de tiro, llevaba el cañón al descubierto, en un montaje fijo y con un mecanismo que ayudaba a cargar. La segunda, de 1955, lo encerró en una torreta giratoria muy grande, de blindaje ligero, y prescindió de ese mecanismo.", "La idea era destruir un carro con un único impacto de un proyectil enorme. La contrapartida era un vehículo muy alto, apenas protegido y con una cadencia de tiro muy baja, por el peso de la munición."],
+ "servicio": ["Nunca pasó de la fase experimental. En 1957 el proyecto se abandonó, igual que el FV215: los misiles contracarro guiados prometían hacer lo mismo con vehículos mucho más ligeros.", "El ejemplar de la segunda fase se conserva en el Museo de Tanques de Bovington."],
+ "juego": "FV4005 Stage II",
+ "fuentes_extra": [["The Tank Museum: «FV4005»", "https://tankmuseum.org/tank-nuts/tank-collection/fv4005"]]
+}
+]

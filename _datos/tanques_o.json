@@ -1,0 +1,496 @@
+[
+ {
+  "slug": "mark-ix",
+  "q": "Mark IX tank",
+  "prototipo": true,
+  "nombre": "Mark IX",
+  "nacion": "Reino Unido",
+  "epoca": "gm1",
+  "tipo": "Transporte blindado de tropas",
+  "anio": 1918,
+  "resumen": "El primer transporte blindado de tropas de la historia: un carro británico de 1918 sin cañones, diseñado para llevar a treinta soldados a través de la tierra de nadie.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Construidos": "34",
+   "Peso": "27 t",
+   "Longitud": "9,73 m",
+   "Anchura": "2,5 m",
+   "Altura": "2,64 m",
+   "Tripulación": "4, más hasta 30 soldados",
+   "Blindaje": "10 mm",
+   "Armamento": "2 ametralladoras de 7,7 mm",
+   "Motor": "Ricardo de 6 cilindros, gasolina",
+   "Potencia": "150 CV",
+   "Velocidad máxima": "6,9 km/h",
+   "Autonomía": "32 km"
+  },
+  "historia": [
+   "En los primeros ataques con carros quedó claro que la infantería no podía seguirlos: los soldados a pie caían bajo las ametralladoras y las posiciones conquistadas se perdían por falta de tropas para ocuparlas. Meter soldados dentro de los carros normales no funcionó, porque el aire viciado los dejaba enfermos e incluso inconscientes.",
+   "La solución fue un vehículo específico para transportar tropas. Los prototipos se aprobaron en 1917 y se construyeron 34 unidades al final de la guerra."
+  ],
+  "diseno": [
+   "Era un carro alargado, con el motor desplazado hacia delante para dejar libre un gran compartimento central, con puertas a los lados por las que los soldados entraban y salían. No llevaba cañones, solo dos ametralladoras.",
+   "Podía transportar hasta treinta hombres, o una carga de unas diez toneladas. Seguía siendo tan lento y estrecho como los carros romboidales."
+  ],
+  "servicio": [
+   "Llegó demasiado tarde para combatir: la guerra terminó antes de que se empleara en una ofensiva.",
+   "Fue el antecesor de todos los transportes blindados de personal posteriores."
+  ]
+ },
+ {
+  "slug": "vickers-medium-mk-ii",
+  "q": "Vickers Medium Mark II",
+  "nombre": "Vickers Medium Mark II",
+  "nacion": "Reino Unido",
+  "epoca": "ew",
+  "tipo": "Carro medio",
+  "anio": 1925,
+  "resumen": "El carro con el que el ejército británico aprendió a usar los blindados entre las dos guerras: rápido para su época y con torreta giratoria.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "En servicio": "1925–1939",
+   "Peso": "12,4 t",
+   "Longitud": "5,18 m",
+   "Anchura": "2,74 m",
+   "Altura": "2,44 m",
+   "Tripulación": "5",
+   "Blindaje": "6–8 mm",
+   "Armamento principal": "Cañón QF de 3 libras (47 mm)",
+   "Armamento secundario": "Ametralladoras",
+   "Motor": "Armstrong Siddeley V8, gasolina",
+   "Potencia": "90 CV",
+   "Velocidad máxima": "25 km/h",
+   "Autonomía": "193 km"
+  },
+  "historia": [
+   "Tras la Primera Guerra Mundial, el ejército británico necesitaba un carro más moderno que los grandes romboidales de 1918. Vickers produjo a partir de 1923 una serie de carros medios, y el Mark II, de 1925, fue la versión principal.",
+   "Con estos carros el Reino Unido llevó a cabo en los años veinte los ejercicios de la Fuerza Mecanizada Experimental, de los que salieron muchas de las ideas sobre el empleo de los carros que se aplicaron después en toda Europa."
+  ],
+  "diseno": [
+   "Tenía una torreta giratoria con un cañón de 47 mm y varias ametralladoras, y una suspensión que le permitía superar los 20 km/h, una velocidad muy alta para su tiempo.",
+   "El blindaje era muy delgado, de menos de 1 cm, y el casco alto y anguloso hacía de él un blanco fácil."
+  ],
+  "servicio": [
+   "Su primer combate fue en 1935, cuando dos carros se emplearon contra la tribu mohmand en la frontera noroeste de la India británica.",
+   "Se retiró a partir de 1939, sustituido por el Cruiser Mk I. Algunos se enviaron a Egipto para pruebas y al menos uno se enterró como fortín en Mersa Matruh."
+  ],
+  "juego": "Vickers Medium Mark II"
+ },
+ {
+  "slug": "cruiser-mk-i",
+  "q": "Cruiser Mk I",
+  "nombre": "Cruiser Mk I (A9)",
+  "nacion": "Reino Unido",
+  "epoca": "ew",
+  "tipo": "Carro de crucero",
+  "anio": 1938,
+  "resumen": "El primer carro de crucero británico y el primero con la torreta en el centro y giro motorizado, que combatió en Francia, Grecia y el norte de África.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Producción": "1936–1941",
+   "Producidos": "125",
+   "Peso": "13 t",
+   "Longitud": "5,8 m",
+   "Anchura": "2,5 m",
+   "Altura": "2,65 m",
+   "Tripulación": "6",
+   "Blindaje": "6–14 mm",
+   "Armamento principal": "Cañón QF de 2 libras (40 mm), 100 proyectiles",
+   "Armamento secundario": "3 ametralladoras, dos de ellas en torretas pequeñas",
+   "Motor": "AEC de 6 cilindros, gasolina",
+   "Potencia": "150 CV",
+   "Velocidad máxima": "40 km/h",
+   "Autonomía": "240 km"
+  },
+  "historia": [
+   "El A9, diseñado por Sir John Carden en Vickers, fue el primer «carro de crucero» británico: un carro rápido pensado para rodear las líneas enemigas y atacar su retaguardia, sus comunicaciones y sus carros. Se fabricaron 125."
+  ],
+  "diseno": [
+   "Fue el primer carro británico con la torreta en el centro del casco y con giro motorizado. Llevaba el nuevo cañón de 2 libras y, delante, dos pequeñas torretas con ametralladora.",
+   "Su blindaje, de 14 mm como máximo, solo detenía las balas. Necesitaba seis tripulantes."
+  ],
+  "servicio": [
+   "Combatió con la 1.ª División Acorazada en Francia en 1940, en Grecia y con las divisiones 2.ª y 7.ª en el norte de África hasta 1941. Su cañón destruía con facilidad los carros italianos y podía medirse con los primeros Panzer II y III de Rommel."
+  ],
+  "juego": "Cruiser Mk I (A9)"
+ },
+ {
+  "slug": "light-tank-mk-vi",
+  "q": "Mk VI light tank",
+  "nombre": "Light Tank Mk VI",
+  "nacion": "Reino Unido",
+  "epoca": "ew",
+  "tipo": "Carro ligero",
+  "anio": 1936,
+  "resumen": "El carro británico más numeroso al comienzo de la Segunda Guerra Mundial: pequeño, rápido y armado solo con ametralladoras.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Producción": "1936–1940",
+   "Producidos": "1.682",
+   "Peso": "5,3 t",
+   "Longitud": "3,96 m",
+   "Anchura": "2,08 m",
+   "Altura": "2,26 m",
+   "Tripulación": "3",
+   "Blindaje": "4–14 mm",
+   "Armamento principal": "Ametralladora Vickers de 12,7 mm; Besa de 15 mm en el Mk VIC",
+   "Motor": "Meadows de 6 cilindros, gasolina",
+   "Potencia": "88 CV",
+   "Velocidad máxima": "56 km/h en carretera",
+   "Autonomía": "210 km"
+  },
+  "historia": [
+   "El Mk VI fue la última de una serie de carros ligeros desarrollados por Vickers en los años treinta, pensados para el reconocimiento y para vigilar las fronteras del Imperio británico. Era barato y se fabricó en gran número: 1.682 entre 1936 y 1940."
+  ],
+  "diseno": [
+   "Era un carro pequeño y muy rápido, con tres tripulantes y una torreta con dos ametralladoras, una de ellas de gran calibre. Su blindaje solo detenía armas ligeras.",
+   "No tenía cañón, de modo que no podía enfrentarse a otros carros, aunque en 1940 se le hizo cumplir ese papel por falta de otros vehículos."
+  ],
+  "servicio": [
+   "Fue el carro más numeroso del cuerpo expedicionario británico en Francia en 1940, donde se perdieron 331. Combatió también contra los italianos en el norte de África a finales de 1940.",
+   "En 1948 algunos todavía combatieron en la guerra árabe-israelí."
+  ]
+ },
+ {
+  "slug": "m2-medium",
+  "q": "M2 medium tank",
+  "nombre": "M2 Medium",
+  "nacion": "Estados Unidos",
+  "epoca": "ew",
+  "tipo": "Carro medio",
+  "anio": 1939,
+  "resumen": "El carro medio estadounidense de 1939, anticuado antes de entrar en servicio, pero cuya mecánica dio origen al M3 Lee y al M4 Sherman.",
+  "ficha": {
+   "Origen": "Estados Unidos",
+   "Producidos": "18 M2 y 94 M2A1",
+   "Peso": "18,7 t",
+   "Longitud": "5,38 m",
+   "Anchura": "2,59 m",
+   "Altura": "2,82 m",
+   "Tripulación": "5",
+   "Armamento principal": "Cañón M3 de 37 mm (200 proyectiles)",
+   "Armamento secundario": "Varias ametralladoras de 7,62 mm",
+   "Motor": "Wright R975 radial, gasolina",
+   "Potencia": "340–400 CV",
+   "Velocidad máxima": "42 km/h",
+   "Autonomía": "210 km"
+  },
+  "historia": [
+   "El arsenal de Rock Island empezó a fabricar el M2 en 1939, a partir del carro ligero M2. Tras las 18 primeras unidades se aprobó la versión M2A1, con una torreta nueva y un motor más potente.",
+   "La campaña de Francia de 1940 mostró enseguida que su cañón de 37 mm y su blindaje ya no bastaban."
+  ],
+  "diseno": [
+   "Llevaba un cañón de 37 mm en la torreta y un número llamativo de ametralladoras, algunas en las esquinas del casco, apuntando a los lados. Introdujo la suspensión de muelles verticales que, con pequeños cambios, usaron después el M3 y el M4.",
+   "El casco era alto y de planchas verticales."
+  ],
+  "servicio": [
+   "Nunca combatió fuera de Estados Unidos y se empleó para instrucción durante toda la guerra.",
+   "Su importancia está en la descendencia: el M3 Lee y el M4 Sherman partieron de su motor, su transmisión y su tren de rodaje."
+  ],
+  "juego": "M2 Medium Tank"
+ },
+ {
+  "slug": "m2-light",
+  "q": "M2 light tank",
+  "nombre": "M2 Light",
+  "nacion": "Estados Unidos",
+  "epoca": "ew",
+  "tipo": "Carro ligero",
+  "anio": 1935,
+  "resumen": "El carro ligero estadounidense de la segunda mitad de los años treinta, antecesor directo del Stuart, que combatió con los Marines en Guadalcanal.",
+  "ficha": {
+   "Variante de la tabla": "M2A4",
+   "Origen": "Estados Unidos",
+   "Producción": "1935–1942",
+   "Producidos": "698",
+   "Peso": "11,6 t",
+   "Longitud": "4,27 m",
+   "Anchura": "2,44 m",
+   "Altura": "2,44 m",
+   "Tripulación": "4",
+   "Armamento principal": "Cañón M5 de 37 mm (103 proyectiles)",
+   "Motor": "Continental R-670 radial de 7 cilindros, gasolina",
+   "Potencia": "250 CV",
+   "Velocidad máxima": "58 km/h",
+   "Autonomía": "320 km"
+  },
+  "historia": [
+   "En los años treinta la ley reservaba los carros a la infantería, de modo que la caballería estadounidense desarrolló los suyos con el nombre de «coches de combate». De ese trabajo salió una familia de carros ligeros muy parecidos para ambas armas, el M1 y el M2.",
+   "Las primeras versiones del M2 llevaban solo ametralladoras, a veces en dos torretas. El M2A4, de 1939, recibió una torreta única con un cañón de 37 mm y fue la versión más fabricada."
+  ],
+  "diseno": [
+   "Utilizaba la suspensión de muelles verticales, muy superior a las anteriores, y un motor radial de aviación que lo hacía rápido. Su blindaje era ligero.",
+   "Del M2A4 derivó directamente el M3 Stuart, con más blindaje."
+  ],
+  "servicio": [
+   "Su único combate fue con el 1.er Batallón de Carros de los Marines en 1942, en Guadalcanal.",
+   "El resto de los ejemplares se dedicó a la instrucción."
+  ]
+ },
+ {
+  "slug": "t-37a",
+  "q": "T-37A tank",
+  "nombre": "T-37A",
+  "nacion": "Unión Soviética",
+  "epoca": "ew",
+  "tipo": "Carro ligero anfibio",
+  "anio": 1933,
+  "resumen": "El primer carro anfibio fabricado en serie en el mundo: un pequeño vehículo soviético de reconocimiento capaz de cruzar ríos flotando.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Producción": "1933–1936",
+   "Producidos": "Unos 1.200",
+   "Peso": "3,2 t",
+   "Longitud": "3,75 m",
+   "Anchura": "2,10 m",
+   "Altura": "1,82 m",
+   "Tripulación": "2",
+   "Blindaje": "3–9 mm",
+   "Armamento principal": "Ametralladora DT de 7,62 mm",
+   "Motor": "GAZ-AA, de camión",
+   "Potencia": "40 CV",
+   "Velocidad máxima": "35 km/h",
+   "Autonomía": "185 km"
+  },
+  "historia": [
+   "A principios de los años treinta la Unión Soviética se interesó por las tanquetas británicas de Vickers capaces de flotar y desarrolló un vehículo similar. El T-37A entró en producción en 1933 y se fabricaron unos 1.200.",
+   "Fue el primer carro anfibio del mundo construido en gran serie."
+  ],
+  "diseno": [
+   "Su casco, ligero y con flotadores, le permitía cruzar ríos impulsado por una hélice trasera. Llevaba una sola ametralladora en una pequeña torreta y un motor de camión.",
+   "El blindaje era tan fino que apenas detenía balas de fusil."
+  ],
+  "servicio": [
+   "Se empleó en gran número en la invasión de Polonia oriental en 1939 y en la guerra contra Finlandia.",
+   "En 1941 seguía en servicio y la mayoría se perdió en los primeros meses de la invasión alemana."
+  ],
+  "juego": "T-37A"
+ },
+ {
+  "slug": "landsverk-l-60",
+  "q": "Landsverk L-60",
+  "nombre": "Landsverk L-60",
+  "nacion": "Suecia",
+  "epoca": "ew",
+  "tipo": "Carro ligero",
+  "anio": 1934,
+  "resumen": "Un carro ligero sueco muy moderno para su época, con suspensión de barras de torsión, del que derivó el Toldi húngaro.",
+  "ficha": {
+   "Origen": "Suecia",
+   "Diseñado": "1934",
+   "Peso": "8,5 t",
+   "Longitud": "4,8 m",
+   "Anchura": "2,08 m",
+   "Altura": "2,05 m",
+   "Tripulación": "3",
+   "Armamento principal": "Cañón Madsen de 20 mm",
+   "Motor": "Büssing-NAG V8, gasolina",
+   "Potencia": "150–160 CV",
+   "Velocidad máxima": "45 km/h",
+   "Autonomía": "270 km"
+  },
+  "historia": [
+   "La empresa sueca Landsverk, en la que trabajaban ingenieros alemanes, diseñó el L-60 a mediados de los años treinta. Era uno de los carros ligeros más avanzados del momento.",
+   "Lo adoptó el ejército sueco, que lo usó en varias versiones con el nombre de Stridsvagn m/38, m/39 y m/40, y se vendió a otros países. Hungría compró la licencia y lo fabricó como 38M Toldi."
+  ],
+  "diseno": [
+   "Fue uno de los primeros carros con suspensión de barras de torsión, que daba una marcha suave y permitía velocidades altas campo a través. Llevaba un cañón automático de 20 mm en las primeras versiones y de 37 mm en las suecas posteriores.",
+   "Su blindaje era ligero, el habitual en un carro de reconocimiento."
+  ],
+  "servicio": [
+   "En Suecia sirvió muchos años. Algunos carros fueron vendidos a Irlanda, y la República Dominicana los mantuvo en servicio hasta principios del siglo XXI.",
+   "A través del Toldi húngaro, combatió en el frente oriental en la Segunda Guerra Mundial."
+  ],
+  "juego": "Strv m/38 (Landsverk L-60)"
+ },
+ {
+  "slug": "fiat-3000",
+  "q": "Fiat 3000",
+  "nombre": "Fiat 3000",
+  "nacion": "Italia",
+  "epoca": "ew",
+  "tipo": "Carro ligero",
+  "anio": 1921,
+  "resumen": "La versión italiana del Renault FT, primer carro producido en serie en Italia, que combatió desde Libia hasta Sicilia.",
+  "ficha": {
+   "Origen": "Italia",
+   "Producidos": "152 (100 del modelo 21 y 52 del modelo 30)",
+   "Peso": "6 t",
+   "Longitud": "4,29 m",
+   "Anchura": "1,65 m",
+   "Altura": "2,20 m",
+   "Tripulación": "2",
+   "Blindaje": "6–16 mm",
+   "Armamento principal": "2 ametralladoras de 6,5 mm; cañón de 37 mm en el modelo 30",
+   "Motor": "Fiat de 4 cilindros, gasolina",
+   "Potencia": "50 CV",
+   "Velocidad máxima": "21 km/h",
+   "Autonomía": "100 km"
+  },
+  "historia": [
+   "Italia compró en 1918 carros Renault FT y decidió fabricar una versión propia mejorada. El Fiat 3000 se aceptó en 1921 y fue el primer carro italiano fabricado en serie.",
+   "Se construyeron 152 en dos modelos: el de 1921, con ametralladoras, y el de 1930, con un cañón de 37 mm."
+  ],
+  "diseno": [
+   "Seguía el diseño del FT: dos tripulantes, torreta giratoria y el motor detrás. Era algo más ligero y rápido, con un motor Fiat de 50 CV.",
+   "Su blindaje y su armamento eran los de un carro de 1918."
+  ],
+  "servicio": [
+   "Entró en combate en Libia en 1926 y después en la guerra de Etiopía de 1935. Se exportó a Albania, Letonia, Hungría y Etiopía.",
+   "En julio de 1943, cuando los aliados desembarcaron en Sicilia, dos compañías de carros italianas seguían equipadas con el Fiat 3000, uno de los últimos carros italianos en enfrentarse a ellos."
+  ],
+  "juego": "Fiat 3000B"
+ },
+ {
+  "slug": "m11-39",
+  "q": "M11/39 tank",
+  "nombre": "Carro Armato M11/39",
+  "nacion": "Italia",
+  "epoca": "ew",
+  "tipo": "Carro medio",
+  "anio": 1939,
+  "resumen": "El primer carro medio italiano, con el cañón en el casco y una torreta con ametralladoras, que combatió en Libia y África Oriental en 1940.",
+  "ficha": {
+   "Origen": "Italia",
+   "Producción": "Enero–junio de 1939",
+   "Producidos": "100 (96 de serie y 4 prototipos)",
+   "Peso": "11,2 t",
+   "Longitud": "4,7 m",
+   "Anchura": "2,2 m",
+   "Altura": "2,3 m",
+   "Tripulación": "3",
+   "Blindaje": "30 mm en el frontal; 14,5 mm en los costados",
+   "Armamento principal": "Cañón Vickers-Terni de 37 mm (84 proyectiles), en el casco",
+   "Armamento secundario": "2 ametralladoras en la torreta",
+   "Motor": "SPA 8T V8, diésel",
+   "Potencia": "105 CV",
+   "Velocidad máxima": "32 km/h en carretera",
+   "Autonomía": "200 km"
+  },
+  "historia": [
+   "El M11/39 fue el primer carro medio italiano. Su nombre indica la categoría, el peso previsto, 11 toneladas, y el año. Se fabricaron 100 en la primera mitad de 1939."
+  ],
+  "diseno": [
+   "Llevaba el cañón de 37 mm en el casco, con muy poco giro, y una pequeña torreta con dos ametralladoras, una disposición parecida a la del M3 Lee estadounidense. El motor diésel reducía el riesgo de incendio.",
+   "El blindaje era fino y la construcción, remachada. Muy pocos tenían radio."
+  ],
+  "servicio": [
+   "En 1940, 72 combatieron en Libia, en la invasión italiana de Egipto y frente a la contraofensiva británica, y 24 en África Oriental.",
+   "Frente a los carros británicos quedó superado, y fue sustituido por el M13/40, con el cañón en la torreta."
+  ],
+  "juego": "Carro Armato M11/39"
+ },
+ {
+  "slug": "l6-40",
+  "q": "L6/40 tank",
+  "nombre": "Carro Armato L6/40",
+  "nacion": "Italia",
+  "epoca": "gm2",
+  "tipo": "Carro ligero",
+  "anio": 1940,
+  "resumen": "El carro ligero italiano de la guerra, con un cañón automático de 20 mm, principal carro italiano en el frente ruso.",
+  "ficha": {
+   "Origen": "Italia",
+   "Producción": "1939–1944",
+   "Producidos": "419",
+   "Peso": "6,8 t",
+   "Longitud": "3,78 m",
+   "Anchura": "1,92 m",
+   "Altura": "2,03 m",
+   "Tripulación": "2",
+   "Armamento principal": "Cañón automático Breda 35 de 20 mm (296 proyectiles)",
+   "Motor": "SPA 180 de 4 cilindros, gasolina",
+   "Potencia": "70 CV",
+   "Velocidad máxima": "42 km/h en carretera",
+   "Autonomía": "200 km"
+  },
+  "historia": [
+   "El L6/40 se desarrolló para sustituir a las tanquetas L3, con una torreta y un arma más potente. Se fabricaron 419, la mayoría antes del armisticio de 1943."
+  ],
+  "diseno": [
+   "Era un carro pequeño, con dos tripulantes y un cañón automático de 20 mm en una torreta para un hombre. Su blindaje solo protegía de armas ligeras.",
+   "Sobre su chasis se construyó el Semovente 47/32, un cazacarros con un cañón de 47 mm."
+  ],
+  "servicio": [
+   "Fue el carro principal de las fuerzas italianas en el frente oriental. Combatió también en los Balcanes, en el norte de África y en la defensa de Sicilia e Italia.",
+   "Tras la guerra siguió en servicio en Italia hasta principios de los años cincuenta."
+  ],
+  "juego": "Carro Armato L6/40"
+ },
+ {
+  "slug": "t-100",
+  "q": "T-100 tank",
+  "prototipo": true,
+  "nombre": "T-100",
+  "nacion": "Unión Soviética",
+  "epoca": "ew",
+  "tipo": "Prototipo de carro pesado",
+  "anio": 1939,
+  "resumen": "El rival del SMK: otro carro pesado soviético de dos torretas, probado en la guerra contra Finlandia y descartado en favor del KV-1.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Construidos": "2",
+   "Longitud": "8,38 m",
+   "Anchura": "3,4 m",
+   "Altura": "3,42 m",
+   "Tripulación": "8",
+   "Armamento principal": "Cañón L-11 de 76,2 mm en la torreta principal y cañón 20-K de 45 mm en la delantera",
+   "Motor": "Mikulin GAM-34BT V12, gasolina",
+   "Potencia": "800 CV",
+   "Velocidad máxima": "35,7 km/h",
+   "Autonomía": "200 km en carretera"
+  },
+  "historia": [
+   "En 1938 la Unión Soviética encargó dos proyectos de carro pesado para sustituir al T-35: el SMK, en la fábrica Kírov, y el T-100, en otra fábrica de Leningrado. Ambos tenían dos torretas.",
+   "Se construyó un prototipo del T-100 en 1939."
+  ],
+  "diseno": [
+   "Llevaba un cañón de 76 mm en la torreta principal, elevada, y uno de 45 mm en la delantera. Era largo, pesado y necesitaba ocho tripulantes.",
+   "Su concepto de varias torretas ya estaba anticuado cuando se construyó."
+  ],
+  "servicio": [
+   "Los tres prototipos de carro pesado, SMK, T-100 y KV, se probaron juntos en diciembre de 1939 en el combate de Summa, durante la guerra contra Finlandia.",
+   "Ninguno de los dos de varias torretas se aceptó. El mando prefirió el KV, de una sola torreta, y el T-100 quedó como prototipo."
+  ],
+  "juego": "T-100"
+ },
+ {
+  "slug": "christie-m1931",
+  "q": "Christie M1931",
+  "prototipo": true,
+  "nombre": "Christie M1931",
+  "nacion": "Estados Unidos",
+  "epoca": "ew",
+  "tipo": "Carro rápido experimental",
+  "anio": 1931,
+  "resumen": "El carro del inventor Walter Christie que podía rodar sobre ruedas o sobre orugas: poco usado en Estados Unidos, pero origen de los BT soviéticos y de los carros de crucero británicos.",
+  "ficha": {
+   "Origen": "Estados Unidos",
+   "Producción": "1930–1931",
+   "Construidos": "9",
+   "Peso": "10 t en combate",
+   "Longitud": "5,55 m",
+   "Anchura": "2,23 m",
+   "Altura": "2,28 m",
+   "Tripulación": "2",
+   "Blindaje": "Hasta 16 mm",
+   "Armamento principal": "Cañón de 37 mm o ametralladora de 12,7 mm, según la versión",
+   "Motor": "Liberty L-12 de aviación, gasolina",
+   "Potencia": "449 CV",
+   "Velocidad máxima": "64 km/h sobre ruedas; 40 km/h sobre orugas"
+  },
+  "historia": [
+   "El ingeniero estadounidense Walter Christie llevaba años diseñando carros con una suspensión de grandes ruedas y muelles, y un motor de avión, para conseguir una movilidad muy alta. El M1931 fue el primero que el ejército estadounidense aceptó para su fabricación, en pequeña cantidad.",
+   "La caballería lo llamó coche de combate T1 y la infantería, carro T3."
+  ],
+  "diseno": [
+   "Como todos los diseños de Christie, podía quitarse las orugas y circular sobre sus ruedas, lo que le permitía superar los 60 km/h en carretera. El motor de avión le daba una potencia enorme para su peso.",
+   "Su blindaje era ligero, y la mecánica, compleja."
+  ],
+  "servicio": [
+   "En Estados Unidos solo se utilizó en unidades experimentales.",
+   "Su influencia fue mucho mayor en Europa: la Unión Soviética compró ejemplares de Christie y desarrolló a partir de ellos la serie de carros rápidos BT, y el Reino Unido aplicó sus ideas en los carros de crucero."
+  ],
+  "juego": "Christie M1931"
+ }
+]

@@ -1,0 +1,26 @@
+PulsaStart English edition — 27 November 2026
+
+Public URLs and the existing daily-game storage key are preserved.
+Publication target: the existing GitHub Pages repository, main branch, root.
+
+Build from this checkout:
+    python _datos/generar_enciclopedia.py
+
+The generator now runs the English translation cache, JS localisation,
+terminology corrections, the original editorial layer, and static validation.
+It does not call a translation service during a normal build.
+
+New Spanish source strings must first be added to english-cache.json.
+english.py collect and english.py fetch prepare these translations; fetch
+uses Google Translate and requires network access. Review technical terms.
+
+Editorial source: editorial.py
+Geometry tool: herramientas/armour-lab.js
+Terminology and proper-name corrections: english_polish.py
+Static release audit: check_english.py
+
+The English release translates the existing catalogue. It is not a full
+historical re-audit of all 187 records. New guides cite specific museum sources.
+No AdSense approval or revenue outcome can be inferred from these checks.
+The original Spanish published version remains in Git commit
+67a96a885a9c9bbeac396464d688cf89f9217604.

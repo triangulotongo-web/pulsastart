@@ -1,0 +1,481 @@
+[
+ {
+  "slug": "lk-ii",
+  "q": "LK II",
+  "prototipo": true,
+  "nombre": "LK II / Stridsvagn m/21",
+  "nacion": "Alemania",
+  "epoca": "gm1",
+  "tipo": "Carro ligero",
+  "anio": 1918,
+  "resumen": "Un carro ligero alemán de 1918 que nunca llegó al frente, pero cuyas piezas, pasadas a Suecia de contrabando, dieron al ejército sueco su primer carro.",
+  "ficha": {
+   "Origen": "Alemania; montado después en Suecia",
+   "Construidos": "2 prototipos en 1918; unos pocos más en Suecia",
+   "Peso": "8,75 t",
+   "Longitud": "5,1 m",
+   "Anchura": "1,9 m",
+   "Altura": "2,5 m",
+   "Tripulación": "3",
+   "Blindaje": "8–14 mm",
+   "Armamento principal": "Cañón Krupp de 37 mm o de 57 mm",
+   "Motor": "Daimler-Benz de 4 cilindros, gasolina",
+   "Potencia": "60 CV"
+  },
+  "historia": [
+   "En 1918 Alemania diseñó un carro ligero, el Leichter Kampfwagen II, montado sobre el chasis de un automóvil. Solo dos prototipos estaban listos en junio de ese año, y el pedido de 580 unidades nunca se completó por el final de la guerra.",
+   "El Tratado de Versalles prohibía a Alemania tener carros. Las piezas de una pequeña serie se enviaron a Suecia declaradas como placas de caldera y maquinaria agrícola, y allí se montaron como Stridsvagn m/21, una versión mejorada del LK II."
+  ],
+  "diseno": [
+   "Tenía el motor delante y el compartimento de la tripulación detrás, con una caseta fija o una torreta según la versión. Era un carro pequeño, pensado para ser rápido de fabricar.",
+   "En 1929 cinco Strv m/21 se reconstruyeron con un motor Scania-Vabis y un cañón de 37 mm o dos ametralladoras, como Strv m/21-29."
+  ],
+  "servicio": [
+   "Fue el primer carro del ejército sueco. En 1929 el oficial alemán Heinz Guderian condujo uno de los vehículos modernizados durante una visita a Suecia."
+  ],
+  "juego": "LK II y Strv m/21"
+ },
+ {
+  "slug": "carden-loyd",
+  "q": "Carden Loyd tankette",
+  "nombre": "Carden-Loyd Mk VI",
+  "nacion": "Reino Unido",
+  "epoca": "ew",
+  "tipo": "Tanqueta",
+  "anio": 1927,
+  "resumen": "La tanqueta británica de dos tripulantes que se vendió y copió en medio mundo y dio origen a las tanquetas polacas, italianas, checas y soviéticas.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Producción": "1927–1935",
+   "Producidos": "Unos 450",
+   "Peso": "1,5 t",
+   "Longitud": "2,44 m",
+   "Anchura": "1,83 m",
+   "Altura": "1,22 m",
+   "Tripulación": "2",
+   "Blindaje": "6–9 mm",
+   "Armamento principal": "Ametralladora Vickers de 7,7 mm (1.000 proyectiles)",
+   "Motor": "Ford T de 4 cilindros, gasolina",
+   "Potencia": "22,5 CV",
+   "Velocidad máxima": "48 km/h en carretera",
+   "Autonomía": "160 km"
+  },
+  "historia": [
+   "En los años veinte los ingenieros británicos John Carden y Vivian Loyd desarrollaron una serie de vehículos de cadenas muy pequeños para dar movilidad y protección a los ametralladores de infantería. El Mark VI, de 1927, fue el modelo definitivo.",
+   "Vickers, que compró la empresa, lo exportó a numerosos países y vendió licencias para fabricarlo."
+  ],
+  "diseno": [
+   "Era un vehículo diminuto, sin torreta, con los dos tripulantes sentados uno al lado del otro y una ametralladora delante. Usaba el motor del Ford T. El blindaje solo protegía de balas a distancia.",
+   "Su sencillez y su bajo precio lo convirtieron en el modelo de las tanquetas de los años treinta."
+  ],
+  "servicio": [
+   "Polonia compró una decena con licencia y desarrolló de ellos las tanquetas TK y TKS. Checoslovaquia compró tres con licencia y las mejoró, la Unión Soviética adquirió veinte y una licencia que acabó dando lugar a un diseño propio, e Italia construyó copias como CV-29, origen de la tanqueta L3."
+  ],
+  "juego": "Carden-Loyd Mk VI"
+ },
+ {
+  "slug": "t-38",
+  "q": "T-38 tank",
+  "nombre": "T-38",
+  "nacion": "Unión Soviética",
+  "epoca": "ew",
+  "tipo": "Carro ligero anfibio",
+  "anio": 1937,
+  "resumen": "La versión mejorada del carro anfibio T-37A, más baja y ancha para flotar mejor, que combatió en Finlandia y en 1941.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Producción": "1937–1939",
+   "Producidos": "1.340",
+   "Peso": "3,3 t",
+   "Longitud": "3,78 m",
+   "Anchura": "2,10 m",
+   "Altura": "1,63 m",
+   "Tripulación": "2",
+   "Blindaje": "3–9 mm",
+   "Armamento principal": "Ametralladora DT de 7,62 mm",
+   "Motor": "GAZ-AA de 4 cilindros, gasolina",
+   "Potencia": "40 CV",
+   "Velocidad máxima": "40 km/h",
+   "Autonomía": "170 km"
+  },
+  "historia": [
+   "Las pruebas del T-37A mostraron muchas deficiencias: poca autonomía, mala flotabilidad y una transmisión que hacía saltar las orugas. El T-38 se desarrolló para corregirlas, tomando ideas también del carro de reconocimiento francés AMR 33.",
+   "Se fabricaron 1.340 entre 1937 y 1939."
+  ],
+  "diseno": [
+   "Conservaba el motor de camión y la torreta de giro manual del T-37A, pero el casco era más bajo y ancho, lo que le permitía flotar sin los flotadores de corcho de su antecesor. La torreta pasó al lado izquierdo.",
+   "Su blindaje seguía siendo muy fino y su única arma, una ametralladora."
+  ],
+  "servicio": [
+   "Participó en la invasión de Polonia oriental y en la guerra contra Finlandia. En 1941 era todavía uno de los carros de reconocimiento más numerosos del Ejército Rojo, y la mayoría se perdió en los primeros meses de la invasión alemana."
+  ],
+  "juego": "T-38"
+ },
+ {
+  "slug": "bt-5",
+  "q": "BT-5",
+  "nombre": "BT-5",
+  "nacion": "Unión Soviética",
+  "epoca": "ew",
+  "tipo": "Carro rápido",
+  "anio": 1933,
+  "resumen": "El carro rápido soviético con el cañón de 45 mm que combatió en España, en Jaljin Gol y en Finlandia, antecesor del BT-7.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Producción": "1933–1935",
+   "Producidos": "Entre 1.800 y 2.100",
+   "Peso": "11,5 t",
+   "Longitud": "5,58 m",
+   "Anchura": "2,23 m",
+   "Altura": "2,25 m",
+   "Tripulación": "3",
+   "Blindaje": "6–13 mm",
+   "Armamento principal": "Cañón 20-K de 45 mm",
+   "Motor": "M-5, gasolina (derivado de un motor de aviación)",
+   "Potencia": "400 CV",
+   "Velocidad máxima": "72 km/h sobre ruedas"
+  },
+  "historia": [
+   "El BT-5 fue la segunda versión de la serie de carros rápidos soviéticos derivados de los diseños de Walter Christie. Sustituyó al BT-2 con una torreta mayor y el cañón de 45 mm del T-26.",
+   "Se fabricaron alrededor de 2.000 entre 1933 y 1935."
+  ],
+  "diseno": [
+   "Como todos los BT, podía quitarse las orugas y rodar sobre sus grandes ruedas por carretera, a más de 70 km/h. Un motor de aviación de 400 CV le daba una movilidad excepcional.",
+   "Su blindaje era muy fino, el precio de tanta velocidad."
+  ],
+  "servicio": [
+   "La Unión Soviética envió BT-5 a la República durante la Guerra Civil española, y el bando sublevado utilizó algunos de los que capturó. Combatió también contra Japón en Jaljin Gol en 1939.",
+   "En la guerra contra Finlandia no pudo superar la línea Mannerheim, donde su blindaje era perforado con facilidad por los cañones contracarro finlandeses. En 1941 la mayoría se perdió frente a la invasión alemana."
+  ],
+  "juego": "BT-5"
+ },
+ {
+  "slug": "cruiser-mk-ii",
+  "q": "Cruiser Mk II",
+  "nombre": "Cruiser Mk II (A10)",
+  "nacion": "Reino Unido",
+  "epoca": "ew",
+  "tipo": "Carro de crucero pesado",
+  "anio": 1938,
+  "resumen": "Un carro nacido como carro de infantería y reconvertido en «crucero pesado», que combatió en Francia, en Tobruk y en Grecia.",
+  "ficha": {
+   "Origen": "Reino Unido",
+   "Producción": "1938–1940",
+   "Producidos": "175",
+   "Peso": "14,3 t",
+   "Longitud": "5,49 m",
+   "Anchura": "2,44 m",
+   "Altura": "2,44 m",
+   "Tripulación": "5",
+   "Armamento principal": "Cañón QF de 2 libras (40 mm), 100 proyectiles",
+   "Motor": "AEC de 6 cilindros, gasolina",
+   "Potencia": "150 CV",
+   "Velocidad máxima": "26 km/h en carretera",
+   "Autonomía": "160 km en carretera"
+  },
+  "historia": [
+   "El A10 se diseñó a partir del Cruiser Mk I con más blindaje, como posible carro de apoyo a la infantería. No se consideró adecuado para ese papel y en 1938 se encargó como «crucero pesado» provisional. Se fabricaron 175."
+  ],
+  "diseno": [
+   "Tenía la misma mecánica y el mismo cañón que el A9, pero suprimía las dos pequeñas torretas de ametralladora y añadía planchas de blindaje, que lo hacían más lento."
+  ],
+  "servicio": [
+   "Formó parte del cuerpo expedicionario británico en Francia en 1940. En el norte de África participó en la defensa de Tobruk en 1941, donde se apreció su fiabilidad en el desierto.",
+   "Sesenta ejemplares muy desgastados se enviaron a Grecia en 1941. Se defendieron bien frente a los carros alemanes, pero más del 90 % se perdieron por averías, sobre todo por las orugas, y no por el fuego enemigo."
+  ],
+  "juego": "Cruiser Mk II (A10)"
+ },
+ {
+  "slug": "m1-combat-car",
+  "q": "M1 combat car",
+  "nombre": "M1 Combat Car",
+  "nacion": "Estados Unidos",
+  "epoca": "ew",
+  "tipo": "Carro ligero de caballería",
+  "anio": 1937,
+  "resumen": "El «coche de combate» de la caballería estadounidense: un carro ligero con otro nombre, porque la ley reservaba los carros a la infantería.",
+  "ficha": {
+   "Origen": "Estados Unidos",
+   "Producidos": "113",
+   "Peso": "Unas 9 t",
+   "Longitud": "4,14 m",
+   "Anchura": "2,4 m",
+   "Altura": "2,26 m",
+   "Tripulación": "4",
+   "Blindaje": "6–16 mm",
+   "Armamento principal": "Ametralladora de 12,7 mm y ametralladoras de 7,62 mm",
+   "Motor": "Continental R-670 radial de 7 cilindros, gasolina",
+   "Potencia": "250 CV",
+   "Velocidad máxima": "72 km/h en carretera",
+   "Autonomía": "161 km en carretera"
+  },
+  "historia": [
+   "La ley de defensa estadounidense reservaba los carros de combate a la infantería. Para que la caballería pudiera tener vehículos blindados de cadenas, los suyos se llamaron «coches de combate». El general Douglas MacArthur, jefe del Estado Mayor, defendía que la caballería tuviera carros para explotar las rupturas.",
+   "El M1 se desarrolló a la vez que el carro ligero M2 de la infantería, casi idéntico. Se fabricaron 113."
+  ],
+  "diseno": [
+   "Llevaba una ametralladora pesada de 12,7 mm y varias de 7,62 mm en una torreta, sin cañón. Su suspensión de muelles verticales y un motor radial le daban mucha velocidad.",
+   "El blindaje solo protegía de armas ligeras."
+  ],
+  "servicio": [
+   "Sirvió en las unidades de caballería mecanizada de finales de los años treinta y nunca combatió. Se retiró en 1943."
+  ],
+  "juego": "M1 Combat Car"
+ },
+ {
+  "slug": "m8-ags",
+  "q": "M8 armored gun system",
+  "prototipo": true,
+  "nombre": "M8 AGS",
+  "nacion": "Estados Unidos",
+  "epoca": "gf",
+  "tipo": "Prototipo de carro ligero",
+  "anio": 1995,
+  "resumen": "El carro ligero que debía sustituir al M551 Sheridan en los paracaidistas estadounidenses, cancelado en 1996 cuando ya se había autorizado su fabricación.",
+  "ficha": {
+   "Origen": "Estados Unidos",
+   "Desarrollo": "Desde 1983",
+   "Construidos": "6 prototipos de preserie y algunos más",
+   "Tripulación": "3",
+   "Blindaje": "Modular, en tres niveles",
+   "Armamento principal": "Cañón rayado M35 de 105 mm de retroceso reducido, con cargador automático (31 proyectiles)",
+   "Motor": "Detroit Diesel 6V92TA, diésel",
+   "Potencia": "550–580 CV",
+   "Velocidad máxima": "72 km/h en carretera",
+   "Autonomía": "480 km"
+  },
+  "historia": [
+   "Tras la mala experiencia del M551 Sheridan, el ejército estadounidense buscó desde los años ochenta un carro ligero para la 82.ª División Aerotransportada y para la caballería ligera. El M8, conocido también como Buford, ganó el concurso y su producción se autorizó en 1995.",
+   "Un año después, en 1996, el programa se canceló por falta de presupuesto. El Sheridan se retiró sin sucesor."
+  ],
+  "diseno": [
+   "Lleva un cañón de 105 mm de retroceso reducido con cargador automático, que permite una tripulación de tres. El blindaje es modular: puede añadirse en tres niveles distintos según la misión, sacrificando peso y transportabilidad.",
+   "En su configuración más ligera podía lanzarse en paracaídas desde un avión de transporte."
+  ],
+  "servicio": [
+   "Nunca entró en servicio. Décadas después, BAE Systems lo presentó a un nuevo concurso de vehículo de apoyo de fuego para la infantería, que en 2022 ganó otro modelo."
+  ],
+  "juego": "M8 AGS"
+ },
+ {
+  "slug": "amx-40",
+  "q": "AMX-40",
+  "prototipo": true,
+  "nombre": "AMX-40",
+  "nacion": "Francia",
+  "epoca": "gf",
+  "tipo": "Prototipo de carro de combate principal",
+  "anio": 1983,
+  "resumen": "Un carro francés desarrollado solo para la exportación en los años ochenta, que compitió en Oriente Próximo y nunca encontró comprador.",
+  "ficha": {
+   "Origen": "Francia",
+   "Construidos": "4 prototipos, entre 1983 y 1985",
+   "Peso": "43,7 t",
+   "Longitud": "10,04 m con el cañón",
+   "Anchura": "3,18 m",
+   "Altura": "2,38 m",
+   "Tripulación": "4",
+   "Blindaje": "Compuesto",
+   "Armamento principal": "Cañón de ánima lisa GIAT de 120 mm (entre 37 y 40 proyectiles)",
+   "Motor": "Poyaud V12, diésel",
+   "Potencia": "1.100 CV",
+   "Velocidad máxima": "70 km/h",
+   "Autonomía": "550–600 km"
+  },
+  "historia": [
+   "En los años ochenta, la empresa estatal francesa GIAT desarrolló el AMX-40 como carro de exportación, sucesor del AMX-32, a su vez una versión mejorada del AMX-30. No estaba pensado para el ejército francés.",
+   "El primer prototipo se presentó en 1983 en la exposición de Satory, y se construyeron cuatro hasta 1985."
+  ],
+  "diseno": [
+   "Tenía blindaje compuesto, un cañón de 120 mm de ánima lisa y un motor de 1.100 CV, al nivel de los carros de su generación, en un vehículo más ligero que la mayoría.",
+   "Su diseño partía de la experiencia del AMX-30 y del AMX-32."
+  ],
+  "servicio": [
+   "Se ofreció a varios países de Oriente Próximo sin éxito. En 1990, el final de la Guerra Fría llenó el mercado de carros de segunda mano y GIAT dejó de ofrecerlo. Francia desarrolló después el Leclerc."
+  ]
+ },
+ {
+  "slug": "it-1",
+  "q": "IT-1",
+  "nombre": "IT-1",
+  "nacion": "Unión Soviética",
+  "epoca": "gf",
+  "tipo": "Carro cazacarros con misiles",
+  "anio": 1968,
+  "resumen": "Un carro soviético sin cañón, armado solo con misiles guiados que salían de un lanzador escamoteable: el único carro de misiles fabricado en serie.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "En servicio": "1968–1970",
+   "Producidos": "220",
+   "Peso": "34,5 t",
+   "Longitud": "6,63 m",
+   "Anchura": "3,30 m",
+   "Altura": "2,20 m",
+   "Tripulación": "3",
+   "Blindaje": "Hasta 220 mm en el frontal de la torreta",
+   "Armamento principal": "Lanzador de misiles guiados 3M7 Drakon (15 misiles)",
+   "Motor": "V-55 V12, diésel",
+   "Potencia": "581 CV",
+   "Velocidad máxima": "50 km/h en carretera",
+   "Autonomía": "391 km en carretera"
+  },
+  "historia": [
+   "En los años sesenta, el dirigente soviético Nikita Jrushchov creía que los misiles guiados harían inútiles los cañones de los carros. Se desarrollaron varios carros de misiles, y uno de ellos, construido sobre el casco del T-62, se aceptó en 1968 como IT-1, «cazador de carros-1».",
+   "Se fabricaron 220 entre 1968 y 1970."
+  ],
+  "diseno": [
+   "En lugar de cañón llevaba un lanzador que salía por una trampilla del techo de la torreta para disparar el misil guiado Drakon y se escondía después para recargar. Transportaba 15 misiles.",
+   "Los misiles necesitaban una distancia mínima para empezar a guiarse, lo que dejaba alrededor del carro una amplia zona en la que no podía alcanzar a nadie. Además, el equipo de guiado pesaba más de media tonelada."
+  ],
+  "servicio": [
+   "Sirvió solo en unas pocas unidades y por muy poco tiempo. A los militares no les gustó por la escasa munición y su inutilidad a corta distancia.",
+   "La idea del misil se mantuvo, pero disparado a través del cañón, como en el T-64B y el T-80."
+  ]
+ },
+ {
+  "slug": "object-775",
+  "q": "Obiekt 775",
+  "prototipo": true,
+  "nombre": "Objeto 775",
+  "nacion": "Unión Soviética",
+  "epoca": "gf",
+  "tipo": "Prototipo de carro de misiles",
+  "anio": 1964,
+  "resumen": "Un carro soviético experimental de solo 1,8 metros de alto, con dos tripulantes encerrados en la torreta y un lanzamisiles de 125 mm.",
+  "ficha": {
+   "Origen": "Unión Soviética",
+   "Construidos": "2 prototipos, en 1964",
+   "Peso": "36 t",
+   "Longitud": "6,12 m",
+   "Anchura": "3,42 m",
+   "Altura": "1,80 m",
+   "Tripulación": "2",
+   "Blindaje": "Hasta 120 mm",
+   "Armamento principal": "Lanzamisiles rayado D-126 de 125 mm (misiles Rubin contracarro y Bur de apoyo)",
+   "Motor": "5TDF, diésel",
+   "Velocidad máxima": "70 km/h",
+   "Autonomía": "500 km"
+  },
+  "historia": [
+   "El Objeto 775 se desarrolló en Cheliábinsk como parte del programa soviético de carros de misiles impulsado por Jrushchov. Se construyeron dos prototipos en 1964."
+  ],
+  "diseno": [
+   "Su silueta era extraordinariamente baja, de apenas 1,8 metros. Los dos tripulantes, conductor y tirador, iban juntos en una cápsula aislada dentro de la torreta. El arma era un tubo de 125 mm que disparaba el misil contracarro Rubin, con un alcance de 4 km, y el misil Bur, de 9 km, contra otros objetivos.",
+   "Los problemas resultaron insalvables: la tripulación veía muy mal el campo de batalla, el diseño era muy complejo y el sistema de guiado de los misiles, poco fiable."
+  ],
+  "servicio": [
+   "No pasó de prototipo."
+  ],
+  "juego": "Objeto 775"
+ },
+ {
+  "slug": "landsverk-l-10",
+  "q": "Landsverk L-10",
+  "nombre": "Landsverk L-10 (Strv m/31)",
+  "nacion": "Suecia",
+  "epoca": "ew",
+  "tipo": "Carro medio",
+  "anio": 1935,
+  "resumen": "El primer carro de la historia construido enteramente por soldadura y uno de los primeros con periscopios, del que Suecia compró solo tres.",
+  "ficha": {
+   "Origen": "Suecia",
+   "Construidos": "3 para el ejército sueco, más un prototipo",
+   "Peso": "11 t",
+   "Longitud": "5,20 m",
+   "Anchura": "2,15 m",
+   "Altura": "2,22 m",
+   "Tripulación": "4",
+   "Blindaje": "8–24 mm",
+   "Armamento principal": "Cañón Bofors de 37 mm",
+   "Motor": "Maybach, gasolina",
+   "Potencia": "150 CV",
+   "Velocidad máxima": "40 km/h",
+   "Autonomía": "150 km"
+  },
+  "historia": [
+   "La empresa sueca Landsverk diseñó el L-10 entre 1930 y 1931. El ejército sueco encargó tres carros y un prototipo de acero dulce, y los recibió en 1935 con la denominación Stridsvagn m/31."
+  ],
+  "diseno": [
+   "Fue el primer carro producido con una construcción enteramente soldada, sin remaches, y uno de los primeros que usaron periscopios en lugar de ranuras de observación para que la tripulación viera el exterior.",
+   "Llevaba un cañón Bofors de 37 mm y una torreta para tres hombres, algo muy avanzado para su época."
+  ],
+  "servicio": [
+   "Por su precio, Suecia no adquirió más. Sirvió hasta 1940, y uno se conserva en el museo de blindados de Axvall."
+  ],
+  "juego": "Strv m/31 (Landsverk L-10)"
+ },
+ {
+  "slug": "type-94-tk",
+  "q": "Type 94 tankette",
+  "nombre": "Type 94 TK",
+  "nacion": "Japón",
+  "epoca": "ew",
+  "tipo": "Tanqueta",
+  "anio": 1935,
+  "resumen": "La tanqueta japonesa de los años treinta, diseñada para abastecer a la infantería en primera línea y muy empleada en China.",
+  "ficha": {
+   "Origen": "Japón",
+   "Producción": "1935–1940",
+   "Producidos": "823",
+   "Peso": "3,4 t",
+   "Longitud": "3,08 m",
+   "Anchura": "1,62 m",
+   "Altura": "1,62 m",
+   "Tripulación": "2",
+   "Armamento principal": "Ametralladora Tipo 91 de 6,5 mm",
+   "Motor": "Mitsubishi de 4 cilindros refrigerado por aire, gasolina",
+   "Potencia": "32 CV",
+   "Velocidad máxima": "40 km/h",
+   "Autonomía": "200 km"
+  },
+  "historia": [
+   "El Tipo 94 se diseñó en 1932 como tractor blindado para remolcar remolques de munición en primera línea, y acabó empleándose también en reconocimiento y apoyo a la infantería. Se fabricaron 823."
+  ],
+  "diseno": [
+   "Era una tanqueta muy pequeña con una torreta para una ametralladora y dos tripulantes. Sobre su chasis se construyeron también vehículos para tender cables telegráficos.",
+   "Su blindaje era muy delgado."
+  ],
+  "servicio": [
+   "En China resultó eficaz, porque el ejército nacionalista chino apenas tenía carros ni armas contracarro. Participó en las campañas de 1937 en adelante.",
+   "A finales de los años treinta ya se consideraba anticuado, pero Japón lo mantuvo en servicio por su utilidad en China."
+  ],
+  "juego": "Type 94 TK"
+ },
+ {
+  "slug": "type-95-heavy",
+  "q": "Type 95 heavy tank",
+  "prototipo": true,
+  "nombre": "Type 95 Ro-Go",
+  "nacion": "Japón",
+  "epoca": "ew",
+  "tipo": "Carro pesado de varias torretas",
+  "anio": 1934,
+  "resumen": "El último carro japonés de varias torretas, un carro pesado de 26 toneladas del que solo se construyeron cuatro.",
+  "ficha": {
+   "Origen": "Japón",
+   "Construidos": "4 prototipos, en 1934",
+   "Peso": "26 t",
+   "Longitud": "6,47 m",
+   "Anchura": "2,7 m",
+   "Altura": "2,9 m",
+   "Tripulación": "5",
+   "Blindaje": "12–35 mm",
+   "Armamento principal": "Cañón de 70 mm en la torreta principal",
+   "Motor": "De 6 cilindros en línea",
+   "Potencia": "290 CV",
+   "Velocidad máxima": "22 km/h",
+   "Autonomía": "110 km"
+  },
+  "historia": [
+   "Como otros países en los años veinte y treinta, Japón experimentó con carros pesados de varias torretas. Tras el prototipo Tipo 91, el desarrollo del Tipo 95 empezó en 1932 y se completó en 1934, con cuatro prototipos."
+  ],
+  "diseno": [
+   "Llevaba una torreta principal con un cañón de 70 mm y torretas auxiliares con armamento secundario. Su blindaje era más grueso que el de sus antecesores.",
+   "Era lento, pesado y difícil de mandar, como todos los carros de su tipo."
+  ],
+  "servicio": [
+   "Nunca se fabricó en serie. El ejército japonés se decantó por carros medios y ligeros, más adecuados para China y el Pacífico."
+  ],
+  "juego": "Type 95 (pesado)"
+ }
+]

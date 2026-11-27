@@ -23,7 +23,7 @@
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   function figura(t) {
-    return `<figure><a href="../../tanques/${t.slug}/"><img src="../../img/${t.slug}.jpg" alt="Fotografía del ${esc(t.nombre)}" width="${t.w}" height="${t.h}"></a>
+    return `<figure><a href="../../tanques/${t.slug}/"><img src="../../img/${t.slug}.jpg" alt="Photograph of ${esc(t.nombre)}" width="${t.w}" height="${t.h}"></a>
       <figcaption><a href="../../tanques/${t.slug}/">${esc(t.nombre)}</a> · ${esc(t.tipo)} · ${esc(t.nacion)}, ${t.anio}</figcaption></figure>`;
   }
 
@@ -38,9 +38,9 @@
     salida.innerHTML = `
       <div class="duo">${figura(a)}${figura(b)}</div>
       <div class="tabla-scroll"><table class="specs versus">
-        <thead><tr><th scope="col">Dato</th><th scope="col">${esc(a.nombre)}</th><th scope="col">${esc(b.nombre)}</th></tr></thead>
+        <thead><tr><th scope="col">Specification</th><th scope="col">${esc(a.nombre)}</th><th scope="col">${esc(b.nombre)}</th></tr></thead>
         <tbody>${filas}</tbody></table></div>
-      <p class="sources">Datos de las fichas de la enciclopedia. Pulsa en la foto o el nombre de cada tanque para leer su historia completa.</p>`;
+      <p class="sources">Data from the vehicle profiles. Select a photograph or vehicle name to read the full profile and its sources.</p>`;
     const url = new URL(location.href);
     url.searchParams.set('a', a.slug);
     url.searchParams.set('b', b.slug);
