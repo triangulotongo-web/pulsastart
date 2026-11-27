@@ -52,7 +52,7 @@ def controls(s,url,language):
     label='Idioma' if es else 'Language'
     auto='Automático (navegador)' if es else 'Automatic (browser)'
     ui=f'''<div class="language-control" data-language-ui><label for="site-language">{label}</label><select id="site-language" aria-label="{label}"><option value="auto">{auto}</option><option value="es">Español</option><option value="en">English</option></select><noscript><a href="{esurl}" lang="es">Español</a> · <a href="{url}" lang="en">English</a></noscript></div>'''
-    s.select_one('.site-head .wrap').append(BeautifulSoup(ui,'html.parser'))
+    s.select_one('.site-head .brand').insert_after(BeautifulSoup(ui,'html.parser'))
     if url=='/privacidad/':
         for node in s.select('[data-language-policy]'):node.decompose()
         policy=('El selector de idioma guarda tu preferencia en el almacenamiento local del navegador (pulsastart.language). En modo Automático se utiliza el idioma que comunica el navegador. La detección se realiza en tu navegador; puedes borrar la preferencia al eliminar los datos de este sitio.' if es else 'The language selector saves your preference in browser local storage (pulsastart.language). Automatic mode uses the language reported by your browser. Detection runs in your browser; you can remove the preference by clearing this site’s stored data.')
