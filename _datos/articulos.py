@@ -241,6 +241,63 @@ HISTORIA = [
     "La respuesta fue el blindaje compuesto, con capas de materiales distintos. El soviético {t-64} lo incorporó en serie con capas de plástico reforzado con fibra de vidrio, el estadounidense {t95-medium} lo había ensayado con sílice fundida, y el {challenger-1} y el {m1-abrams} adoptaron el blindaje británico Chobham.",
     "A principios de los años ochenta llegó el blindaje reactivo, bloques con explosivo que estallan al recibir el impacto y desvían el chorro de la carga hueca: los {magach} israelíes fueron de los primeros carros en llevarlo al combate, en el Líbano en 1982. Más tarde, el {merkava} Mark 4 añadió un sistema de protección activa capaz de destruir en vuelo los cohetes y misiles enemigos."]),
   ]},
+ {"slug": "vida-dentro-de-un-tanque", "imagen": "t-34",
+  "titulo": "La vida dentro de un tanque: cinco hombres en una caja de acero",
+  "resumen": "Cómo era la vida de la tripulación dentro de un carro de combate: el calor, el ruido, el trabajo del cargador y del jefe de carro, y por qué la tripulación contaba tanto como el blindaje.",
+  "secciones": [
+   ("Un ecosistema de metal", [
+    "Dentro de un carro de combate no se puede estar de pie: los ocupantes van sentados o agachados durante horas, sobre un suelo que vibran los motores y los impactos. En verano el habitáculo alcanzaba temperaturas insoportables, sobre todo en los primeros modelos sin ventilación, y en invierno el frío era igual de severo.",
+    "El ruido era otro problema: los motores de los primeros carros eran tan ruidosos que la conversación era imposible y la tripulación se comunicaba con gestos. El olor a combustible, aceite caliente y sudor se impregnaba en la ropa y en las manos."]),
+   ("El cargador", [
+    "De todos los puestos, el del cargador era el más duro. En un {t-34} de 1941 tenía que introducir a mano proyectiles de más de veinte kilos por una escotilla lateral, en medio del combate y a veces tumbado, manteniendo un ritmo que fijaba la cadencia de disparo de todo el vehículo.",
+    "La solución vino con el cargador automático: el {t-64} soviético y después el {t-72} prescindieron del cargador humano y bajaron la tripulación a tres hombres. El {t-54-t-55}, en cambio, mantuvo durante décadas al cargador manual como pieza imprescindible de su diseño."]),
+   ("El jefe de carro", [
+    "En los primeros carros el jefe de carro hacía casi todo: mandaba, buscaba el objetivo y muchas veces disparaba él mismo, sin una escotilla propia desde la que observar. En el {t-34} original esa acumulación de tareas era una de sus mayores debilidades.",
+    "Los carros occidentales resolvieron antes el problema: en el {m4-sherman} y en el {churchill} el jefe tenía su propia escotilla, un visor y, más tarde, un periscopio, y se dedicaba a dirigir mientras otros disparaban. La radio, casi inexistente en los primeros carros soviéticos, fue extendiéndose poco a poco hasta ser imprescindible."]),
+   ("Entrenar como una tripulación", [
+    "Un carro no lo maneja una persona sino una tripulación, y esa coordinación se entrenaba durante meses. En el ejército británico, por ejemplo, muchos tripulantes de los carros de crucero se formaron antes en el {m3-lee}, un vehículo lento y torpe que nadie quería, precisamente porque servía para enseñar lo básico.",
+    "El vínculo entre la tripulación y su vehículo era fuerte: los nombres pintados en los cascos, las marcas de impactos conservadas y las pequeñas reparaciones hechas por los propios soldados formaban parte de la vida del carro. Perder a un compañero era perderlo para siempre: las tripulaciones rara vez se recomponían por completo."]),
+   ("Del vapor al aire acondicionado", [
+    "Los carros de la Guerra Fría mejoraron las condiciones sin resolverlas del todo. El {m1-abrams} y el {leopard-2} llevaban sistemas NBC que sellaban el habitáculo y lo presurizaban, y el {t-80} sustituyó el diésel por una turbina de gas mucho más compacta.",
+    "El diseño israelí del {merkava} llevó la protección de la tripulación al extremo: motor delante para absorber el impacto, compartimento de munición separado y una puerta trasera para evacuar a los heridos. Incluso con todas estas mejoras, el espacio sigue siendo el de una pequeña habitación compartida por cuatro o cinco personas."]),
+  ]},
+ {"slug": "del-diseno-al-frente", "imagen": "mbt-70",
+  "titulo": "Del plano al frente: cómo nace un carro de combate",
+  "resumen": "Del requisito táctico al vehículo en serie: diseño, prototipos, pruebas, producción de guerra y las decisiones políticas que cambiaron los carros.",
+  "secciones": [
+   ("Primero la necesidad", [
+    "Ningún carro se diseña en abstracto: nace de una necesidad concreta del ejército que lo encarga. El británico quería un vehículo rápido para explotar las rupturas del frente, de ahí los carros de crucero como el {cruiser-mk-i}; el francés buscaba apoyo directo a la infantería, y de ahí el {fcm-36}; los alemanes necesitaban instrucción barata, y el {panzer-i} cumplió ese papel antes de ir a la guerra.",
+    "La lección más duradera fue la disposición generalizada por el {renault-ft}: conductor delante, torreta en el centro y motor detrás. Más de cien años después, casi todos los carros del mundo conservan esa organización."]),
+   ("Del boceto al prototipo", [
+    "Un proyecto pasa por años de papel antes de convertirse en acero: oficina de diseño, especificaciones, prototipo, pruebas y correcciones. Los soviéticos eran maestros de la iteración rápida: del carro rápido {bt-7} salieron directamente las mejoras que culminaron en el {t-34}, cuyo equipo de Járkov modificó el diseño sobre la marcha según llegaban los informes del frente.",
+    "En España, el capitán Félix Verdeja siguió el mismo camino con recursos mínimos: partiendo de los Panzer I y T-26 capturados, diseñó el {verdeja}, un carro que superó al T-26 en las pruebas pero que nunca se fabricó en serie."]),
+   ("La guerra acelera todo", [
+    "La guerra convirtió los procesos de años en meses. El {t-34} se simplificó una y otra vez para producir más rápido; el {panther} entró en combate en 1943 con problemas de fiabilidad que sus diseñadores no habían terminado de resolver; el {tiger-i} fue un prodigio técnico imposible de fabricar en masa; y el {m4-sherman} fue concebido desde el principio para ser sencillo, fabricable en muchas fábricas y transportable por barco.",
+    "El resultado fue que los carros más feos sobre el papel, los más fáciles de producir y reparar, fueron los que ganaron la guerra por agotamiento del enemigo."]),
+   ("Cuando la política manda", [
+    "Los carros también los decide la política. El {mbt-70} fue el intento conjunto de Estados Unidos y Alemania de construir un único carro principal para la OTAN; al cancelarse en 1970, cada país siguió por su lado y nació la divergencia entre el {m1-abrams} y el {leopard-2}, dos hermanos que comparten casi todo salvo el motor.",
+    "Las decisiones de exportación deformaron diseños enteros: el {t-72} soviético se fabricó en docenas de versiones según el cliente, desde el {t-72} iraquí hasta las variantes fabricadas bajo licencia en otros países, mientras que el {t-64} soviético quedó como el carro de diseño puro, con su cargador automático y sus tres tripulantes."]),
+   ("Diseñar para el enemigo equivocado", [
+    "La mayor parte de los fracasos vinieron de diseñar para la guerra anterior. Los carros ligeros de los años treinta, como el británico {valentine} o el francés {hotchkiss-h35}, estaban pensados para conflictos cortos y fueron superados por los cañones contracarro y los blindajes inclinados de la guerra real.",
+    "El ciclo se repitió en la Guerra Fría: ante la supuesta superioridad de los misiles anticarro, Estados Unidos canceló el {m1-abrams} casi antes de nacer y la Unión Soviética apostó por el {it-1}, un carro armado solo con misiles que resultó un callejón sin salida. Cuando la guerra del Golfo demostró que el cañón seguía siendo el rey, el {m1-abrams} volvió con fuerza y el {leopard-2} se consolidó como el estándar europeo."]),
+  ]},
+ {"slug": "el-tanque-y-la-infanteria", "imagen": "stug-iii",
+  "titulo": "Cazacarros y carros de asalto: la otra mitad de la guerra acorazada",
+  "resumen": "No todos los blindados buscaban lo mismo: los cazacarros sacrificaban blindaje por potencia de fuego y los carros de asalto renunciaban a la torreta. Una historia de especialización.",
+  "secciones": [
+   ("La idea alemana", [
+    "La doctrina alemana de la guerra favoreció la especialización más que ningún otro ejército. El {stug-iii} eliminó la torreta y montó el cañón en una casamata fija: menos blindaje, menos peso y una silueta muy baja que lo hacía difícil de descubrir. Nació como cañón de asalto para apoyar a la infantería y acabó siendo uno de los cazacarros más producidos de la guerra.",
+    "Sobre el mismo principio se construyeron el {hetzer}, el {elefant} y el {jagdtiger}, cazacarros cada vez más pesados y potentes que buscaban destruir a los carros aliados a distancia, aunque sus casamatas fijas impedían girar el arma sin mover todo el vehículo."]),
+   ("La otra escuela", [
+    "Estados Unidos y la Unión Soviética apostaron por vehículos más versátiles: el {m10} estadounidense era un cazacarros con torreta y un cañón de 76 mm, mientras que el soviético {su-76} combinaba funciones de apoyo a la infantería y de caza de carros en un único chasis.",
+    "El resultado fue que el cazacarros germánico, sin torreta y con casamata, era más barato y con mejor ángulo de tiro, pero el estadounidense, más parecido a un carro normal, era más flexible en el campo de batalla."]),
+   ("El tanque que iba a pie con los soldados", [
+    "En el otro extremo estaba el carro de infantería británico: el {matilda-ii} era lento, casi inmóvil y fuertemente blindado, diseñado para avanzar al paso de los soldados y resistir los cañones antitanque. No era rápido, pero cumplía su función de dar fuego de apoyo directo a la infantería.",
+    "El {churchill} británico combinaba esa función con una torreta útil y un chasis pensado para trinchera y para el desembarco, con una capacidad de cruzar obstáculos que lo hizo famoso en Normandía."]),
+   ("Cuando todo se fusionó", [
+    "La posguerra borró casi todas estas categorías: el carro de combate principal moderno, como el {leopard-2} o el {m1-abrams}, hace de todo: caza de carros, apoyo a la infantería y exploración. La especialización se mantuvo solo en versiones derivadas para ingenieros, recuperación y lanzacohetes.",
+    "La lección de la guerra fue que la versatilidad del carro de combate general es más útil que la especialización extrema, pero que el cazacarros y el carro de asalto demostraron que un vehículo bien diseñado para una misión concreta puede rendir más que un todoterreno mediocre."]),
+  ]},
 ]
 
 # Batallas, en un archivo aparte

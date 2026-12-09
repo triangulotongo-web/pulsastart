@@ -348,9 +348,16 @@
   ],
   "servicio": [
    "Combatió en todos los frentes desde Polonia hasta Berlín. Con el cañón largo podía enfrentarse en igualdad al T-34 y al Sherman.",
-   "Alemania lo exportó a varios países aliados y neutrales; España recibió veinte de la versión Ausf. H en 1943. Siria todavía empleó algunos contra Israel en los años sesenta."
+   "Alemania lo exportó a varios países aliados y neutrales; España recibió veinte de la versión Ausf. H en 1943. Siria todavía empleó algunos contra Israel en los años sesenta.",
+   "El Panzer IV fue el carro alemán más producido de la guerra y el único que se mantuvo en primera línea hasta el final. Sus versiones sucesivas, de la Ausf. D a la Ausf. J, lo fueron haciendo más pesado y mejor armado a costa de la fiabilidad."
   ],
-  "juego": "Panzer IV Ausf. A, Panzer IV F1 y Panzer IV H"
+  "juego": "Panzer IV Ausf. A, Panzer IV F1 y Panzer IV H",
+  "fuentes_extra": [
+   [
+    "Deutsches Panzermuseum Munster",
+    "https://daspanzermuseum.de/"
+   ]
+  ]
  },
  {
   "slug": "tiger-i",
@@ -388,9 +395,16 @@
   ],
   "servicio": [
    "Entró en combate en el frente de Leningrado a finales del verano de 1942 y poco después en Túnez. Se encuadraba en batallones independientes de carros pesados, que el mando enviaba a los puntos críticos del frente.",
-   "Su reputación superó con mucho a su número. Las averías, la falta de vehículos de recuperación y la escasez de combustible causaron tantas bajas como el enemigo. El Tiger 131, capturado en Túnez en 1943, se conserva en funcionamiento en el Museo de Tanques de Bovington."
+   "Su reputación superó con mucho a su número. Las averías, la falta de vehículos de recuperación y la escasez de combustible causaron tantas bajas como el enemigo. El Tiger 131, capturado en Túnez en 1943, se conserva en funcionamiento en el Museo de Tanques de Bovington.",
+   "Solo se fabricaron 492 unidades. Su mantenimiento era muy exigente: el consumo de combustible y la vida útil de la transmisión limitaban su utilidad en las largas marchas del frente oriental, donde se usó sobre todo en defensa de puntos clave."
   ],
-  "juego": "Tiger I"
+  "juego": "Tiger I",
+  "fuentes_extra": [
+   [
+    "Deutsches Panzermuseum Munster",
+    "https://daspanzermuseum.de/"
+   ]
+  ]
  },
  {
   "slug": "panther",
@@ -420,7 +434,8 @@
   },
   "historia": [
    "El Panther fue consecuencia directa del T-34. Tras estudiar el carro soviético a finales de 1941, Alemania encargó un carro medio nuevo que reuniera sus virtudes: blindaje inclinado, orugas anchas y un cañón largo. Se impuso la propuesta de la empresa MAN.",
-   "Entró en producción a principios de 1943 con mucha prisa, y hasta 1945 se fabricaron unos 6.000."
+   "Entró en producción a principios de 1943 con mucha prisa, y hasta 1945 se fabricaron unos 6.000.",
+   "Entró en combate por primera vez en julio de 1943, en el saliente de Kursk, con problemas de fiabilidad que sus diseñadores no habían terminado de resolver: en las primeras semanas muchos se averiaron antes de cumplir su misión."
   ],
   "diseno": [
    "La placa frontal del casco, de 80 mm inclinada 55 grados, equivalía a un espesor muy superior y era casi inmune a los cañones de los carros aliados de 1943. Su cañón de 75 mm y 70 calibres de longitud tenía más capacidad de perforación que el de 88 mm del Tiger I. Los costados, en cambio, eran delgados y vulnerables.",
@@ -430,7 +445,13 @@
    "Su estreno en Kursk, en julio de 1943, fue decepcionante: muchos quedaron fuera de combate por averías e incendios del motor antes de llegar a luchar. Las versiones posteriores corrigieron parte de los defectos.",
    "En Normandía y en el frente oriental se mostró como un adversario muy peligroso a larga distancia. Tras la guerra, el ejército francés utilizó durante unos años carros Panther capturados."
   ],
-  "juego": "Panther A"
+  "juego": "Panther A",
+  "fuentes_extra": [
+   [
+    "Deutsches Panzermuseum Munster",
+    "https://daspanzermuseum.de/"
+   ]
+  ]
  },
  {
   "slug": "tiger-ii",
@@ -468,9 +489,16 @@
   ],
   "servicio": [
    "Entró en combate en Normandía en julio de 1944 y participó en la ofensiva de las Ardenas y en las últimas batallas en Hungría y Alemania.",
-   "En posiciones defensivas era un adversario formidable, pero su escaso número, las averías y la falta de combustible impidieron que tuviera un efecto real en el curso de la guerra. Muchos fueron abandonados o destruidos por sus propias tripulaciones."
+   "En posiciones defensivas era un adversario formidable, pero su escaso número, las averías y la falta de combustible impidieron que tuviera un efecto real en el curso de la guerra. Muchos fueron abandonados o destruidos por sus propias tripulaciones.",
+   "Se fabricaron unas 489 unidades. Aún más pesado y glotón que el Tiger I, entró en servicio ya en 1944, cuando la superioridad aérea aliada hacía cada vez más difíciles sus desplazamientos."
   ],
-  "juego": "Tiger II"
+  "juego": "Tiger II",
+  "fuentes_extra": [
+   [
+    "Deutsches Panzermuseum Munster",
+    "https://daspanzermuseum.de/"
+   ]
+  ]
  },
  {
   "slug": "stug-iii",
@@ -541,7 +569,8 @@
   },
   "historia": [
    "El T-34 fue desarrollado en Járkov por el equipo de Mijaíl Koshkin a partir de los carros rápidos BT. Reunía en un solo vehículo la experiencia soviética de los años treinta: un motor diésel, la suspensión Christie de grandes ruedas y un blindaje pensado para resistir los cañones contracarro que habían diezmado a los carros ligeros en España.",
-   "La producción empezó en 1940. Tras la invasión alemana las fábricas se trasladaron a los Urales y el diseño se simplificó sin descanso para producir más. Entre la URSS y, después de la guerra, Polonia y Checoslovaquia se fabricaron más de 84.000."
+   "La producción empezó en 1940. Tras la invasión alemana las fábricas se trasladaron a los Urales y el diseño se simplificó sin descanso para producir más. Entre la URSS y, después de la guerra, Polonia y Checoslovaquia se fabricaron más de 84.000.",
+   "El proyecto lo dirigió Mijaíl Koshkin, que murió en septiembre de 1940, antes de ver su carro en combate; le sustituyó Aleksandr Morozov, que se encargó de las mejoras de guerra."
   ],
   "diseno": [
    "Sus planchas de 45 mm estaban muy inclinadas, lo que aumentaba el espesor efectivo y favorecía el rebote de los proyectiles. Las orugas anchas le permitían moverse por barro y nieve donde los carros alemanes se quedaban atascados, y el cañón de 76 mm era superior a los de sus rivales de 1941.",
@@ -551,7 +580,13 @@
    "Su aparición en 1941 sorprendió al ejército alemán, cuyos cañones contracarro habituales no podían perforarlo de frente. Fue la razón directa del desarrollo del Panther y del rearme del Panzer IV.",
    "El T-34 fue el carro principal del Ejército Rojo hasta Berlín. Después combatió en Corea y en numerosos conflictos de la segunda mitad del siglo XX, y algunos países lo mantuvieron en servicio durante décadas."
   ],
-  "juego": "T-34 modelo 1941, T-34 (1942) y T-34-85"
+  "juego": "T-34 modelo 1941, T-34 (1942) y T-34-85",
+  "fuentes_extra": [
+   [
+    "Museo de Tanques de Kúbinka (Parque «Patriota»)",
+    "https://parkpatriot.ru/obekty/restavratsionno-tekhnicheskiy-tsentr/"
+   ]
+  ]
  },
  {
   "slug": "kv-1",
@@ -619,7 +654,8 @@
   },
   "historia": [
    "La aparición del Tiger y del Panther en 1943 obligó a la Unión Soviética a renovar sus carros pesados. A partir del KV se desarrolló la serie IS, llamada así por Iósif Stalin. Tras una breve versión con cañón de 85 mm, se optó por el de 122 mm, derivado de una pieza de artillería de campaña.",
-   "Entre 1943 y 1945 se fabricaron 3.854 IS-2."
+   "Entre 1943 y 1945 se fabricaron 3.854 IS-2.",
+   "Desarrollado a partir del IS-1 como respuesta a los carros pesados alemanes, montaba el cañón de 122 mm D-25T, una pieza de artillería naval adaptada al carro que confería una potencia de fuego enorme a cambio de una cadencia lenta."
   ],
   "diseno": [
    "Con 46 toneladas pesaba prácticamente lo mismo que un Panther, pero llevaba un blindaje frontal de 100 a 120 mm y un cañón mucho mayor. Su proyectil explosivo de 25 kg era devastador contra edificios, búnkeres y cañones contracarro, el tipo de objetivo más habitual en las ofensivas soviéticas.",
@@ -629,7 +665,13 @@
    "Los IS-2 se agruparon en regimientos de carros pesados de la Guardia, reservados para romper las defensas más sólidas. Combatieron desde principios de 1944 y tuvieron un papel destacado en el asalto a las ciudades fortificadas de Alemania, incluida Berlín.",
    "Después de la guerra se modernizó y siguió en servicio en la Unión Soviética y en varios países aliados durante décadas."
   ],
-  "juego": "IS-2 (1944)"
+  "juego": "IS-2 (1944)",
+  "fuentes_extra": [
+   [
+    "Museo de Tanques de Kúbinka (Parque «Patriota»)",
+    "https://parkpatriot.ru/obekty/restavratsionno-tekhnicheskiy-tsentr/"
+   ]
+  ]
  },
  {
   "slug": "m4-sherman",
@@ -663,9 +705,16 @@
   ],
   "servicio": [
    "Entró en combate con el ejército británico en El Alamein, en octubre de 1942, y desde entonces fue el carro principal de estadounidenses, británicos, franceses libres y otros aliados. La Unión Soviética recibió miles por la Ley de Préstamo y Arriendo. Los británicos montaron en algunos su cañón de 17 libras, dando lugar al Sherman Firefly.",
-   "Tras 1945 siguió en servicio en medio mundo. Combatió en Corea, e Israel utilizó versiones muy modificadas hasta los años setenta."
+   "Tras 1945 siguió en servicio en medio mundo. Combatió en Corea, e Israel utilizó versiones muy modificadas hasta los años setenta.",
+   "Más de 17.000 Sherman llegaron a la Unión Soviética por el programa de préstamo y arriendo, y otros miles equiparon a los ejércitos británico, francés y de la Commonwealth, además de pelear en el norte de África, en Italia y en el Pacífico."
   ],
-  "juego": "M4A3 Sherman y Sherman Firefly"
+  "juego": "M4A3 Sherman y Sherman Firefly",
+  "fuentes_extra": [
+   [
+    "The National Museum of the United States Army",
+    "https://www.thenmusa.org/"
+   ]
+  ]
  },
  {
   "slug": "m18-hellcat",
@@ -847,9 +896,16 @@
   ],
   "servicio": [
    "Fue el carro estándar del Pacto de Varsovia y se exportó a decenas de países. Intervino en Hungría en 1956 y en Checoslovaquia en 1968, en las guerras árabe-israelíes, en Vietnam, en la guerra entre Irán e Irak y en innumerables conflictos de África y Asia.",
-   "Muchos ejércitos lo han modernizado con blindaje adicional, nuevos sistemas de tiro o cañones distintos, y sigue en servicio en varios países más de setenta años después de su aparición."
+   "Muchos ejércitos lo han modernizado con blindaje adicional, nuevos sistemas de tiro o cañones distintos, y sigue en servicio en varios países más de setenta años después de su aparición.",
+   "El T-54/T-55 se fabricó en la Unión Soviética y bajo licencia en Polonia, Checoslovaquia y China durante casi cuarenta años. Se exportó a decenas de ejércitos y algunos países lo mantuvieron en servicio hasta bien entrado el siglo XXI."
   ],
-  "juego": "T-54A, T-55A checoslovaco y T-55AM húngaro"
+  "juego": "T-54A, T-55A checoslovaco y T-55AM húngaro",
+  "fuentes_extra": [
+   [
+    "Museo de Tanques de Kúbinka (Parque «Patriota»)",
+    "https://parkpatriot.ru/obekty/restavratsionno-tekhnicheskiy-tsentr/"
+   ]
+  ]
  },
  {
   "slug": "centurion",
@@ -882,9 +938,16 @@
   ],
   "servicio": [
    "Combatió en Corea con el ejército británico, donde destacó por su capacidad para moverse por terreno montañoso. India lo empleó contra Pakistán en 1965 y Australia en Vietnam.",
-   "Israel, que lo modernizó con el cañón de 105 mm y un motor diésel, lo utilizó de forma decisiva en 1967 y en la defensa de los Altos del Golán en 1973. Sudáfrica desarrolló a partir de él el carro Olifant, y varios vehículos derivados siguen en servicio."
+   "Israel, que lo modernizó con el cañón de 105 mm y un motor diésel, lo utilizó de forma decisiva en 1967 y en la defensa de los Altos del Golán en 1973. Sudáfrica desarrolló a partir de él el carro Olifant, y varios vehículos derivados siguen en servicio.",
+   "Se fabricaron unos 4.500 Centurion y se exportaron a más de una docena de países, entre ellos India, Suecia, Suiza, Países Bajos y Canadá. En Oriente Próximo, Israel los modernizó como Sho't y lucharon con ellos en 1967 y 1973."
   ],
-  "juego": "Centurion Mk 3"
+  "juego": "Centurion Mk 3",
+  "fuentes_extra": [
+   [
+    "The Tank Museum (Bovington): colección de carros",
+    "https://tankmuseum.org/tank-nuts/tank-collection"
+   ]
+  ]
  },
  {
   "slug": "m60",
@@ -989,7 +1052,8 @@
   },
   "historia": [
    "En los años sesenta la Unión Soviética había desarrollado el T-64, un carro muy avanzado pero caro y de mecánica delicada. El T-72, diseñado en la fábrica de Nizhni Taguil, nació como alternativa más sencilla y barata, apta para una producción masiva y para armar a los aliados.",
-   "Entró en servicio en 1973. Se ha fabricado también bajo licencia en Polonia, Checoslovaquia, India y Yugoslavia, y el total ronda los 25.000 carros."
+   "Entró en servicio en 1973. Se ha fabricado también bajo licencia en Polonia, Checoslovaquia, India y Yugoslavia, y el total ronda los 25.000 carros.",
+   "Nació como evolución del T-64 para corregir sus defectos: mantuvo el cargador automático y la tripulación de tres, pero reforzó el chasis y el compartimento del motor. La versión «Ural» introdujo las primeras placas de blindaje compuesto en un carro de serie."
   ],
   "diseno": [
    "Un cargador automático situado bajo la torreta alimenta el cañón de 125 mm y permite prescindir del cuarto tripulante. Gracias a ello el T-72 es muy bajo y compacto, y pesa unas quince toneladas menos que los carros occidentales de su generación. Desde la versión T-72A, la torreta incorpora blindaje compuesto.",
@@ -999,7 +1063,13 @@
    "Combatió en el Líbano en 1982 con el ejército sirio y fue el carro principal de Irak en la guerra contra Irán. En la guerra del Golfo de 1991, las versiones de exportación iraquíes, con munición y sistemas de tiro inferiores, fueron superadas con claridad por el M1 Abrams y el Challenger.",
    "Ha participado en las guerras de Chechenia, de la antigua Yugoslavia y de Ucrania, entre otras. Continuamente modernizado, sigue siendo uno de los carros más numerosos del mundo."
   ],
-  "juego": "T-72A y T-72M1 polaco"
+  "juego": "T-72A y T-72M1 polaco",
+  "fuentes_extra": [
+   [
+    "Museo de Tanques de Kúbinka (Parque «Patriota»)",
+    "https://parkpatriot.ru/obekty/restavratsionno-tekhnicheskiy-tsentr/"
+   ]
+  ]
  },
  {
   "slug": "amx-30",
@@ -1112,9 +1182,16 @@
   ],
   "servicio": [
    "Su primera campaña fue la guerra del Golfo de 1991, en la que destruyó cientos de carros iraquíes, muchas veces de noche o a distancias desde las que el adversario no podía verlo, gracias a sus visores térmicos.",
-   "Volvió a combatir en Irak a partir de 2003. Lo utilizan también Egipto, Arabia Saudí, Kuwait, Australia y otros países, y sigue en producción en versiones modernizadas."
+   "Volvió a combatir en Irak a partir de 2003. Lo utilizan también Egipto, Arabia Saudí, Kuwait, Australia y otros países, y sigue en producción en versiones modernizadas.",
+   "Entró en combate en la guerra del Golfo de 1991 y demostró una superioridad clara sobre los T-72 iraquíes. Desde entonces ha recibido mejoras sucesivas, del M1A1 con cañón de 120 mm al M1A2 con sistemas digitales, y se han fabricado más de 9.000 unidades en todas sus versiones."
   ],
-  "juego": "M1 Abrams y M1A1 Abrams"
+  "juego": "M1 Abrams y M1A1 Abrams",
+  "fuentes_extra": [
+   [
+    "The National Museum of the United States Army",
+    "https://www.thenmusa.org/"
+   ]
+  ]
  },
  {
   "slug": "merkava",
@@ -1151,7 +1228,8 @@
   ],
   "servicio": [
    "Entró en combate en la guerra del Líbano de 1982. Desde entonces ha participado en todos los conflictos de Israel.",
-   "No se ha exportado en cantidades significativas: es un carro pensado para las necesidades y el terreno de un solo ejército."
+   "No se ha exportado en cantidades significativas: es un carro pensado para las necesidades y el terreno de un solo ejército.",
+   "Israel es el único país que lo ha empleado habitualmente en combate, y su doctrina es deliberadamente distinta a la de otros ejércitos: el tanque avanza primero y la infantería lo sigue, porque el Merkava está diseñado sobre todo para proteger a su tripulación."
   ],
   "juego": "Merkava Mk.1"
  },
@@ -1436,9 +1514,16 @@
   ],
   "servicio": [
    "Al terminar la Guerra Fría, Alemania y Países Bajos vendieron cientos de carros excedentes, y el Leopard 2 pasó a equipar a casi veinte ejércitos. España recibió carros 2A4 alemanes y fabricó en Sevilla 219 unidades de la versión Leopardo 2E.",
-   "No combatió hasta el siglo XXI: Canadá y Dinamarca lo emplearon en Afganistán, Turquía en Siria y Ucrania desde 2023."
+   "No combatió hasta el siglo XXI: Canadá y Dinamarca lo emplearon en Afganistán, Turquía en Siria y Ucrania desde 2023.",
+   "Desde su entrada en servicio en 1979 ha recibido versiones sucesivas, del 2A1 al actual 2A7, y se ha exportado a casi veinte ejércitos. España lo fabrica en Sevilla como Leopardo 2E, una de las versiones más avanzadas."
   ],
-  "juego": "Leopard 2A4"
+  "juego": "Leopard 2A4",
+  "fuentes_extra": [
+   [
+    "Krauss-Maffei Wegmann (fabricante)",
+    "https://www.kmw.de/"
+   ]
+  ]
  },
  {
   "slug": "strv-103",
@@ -1618,7 +1703,8 @@
   },
   "historia": [
    "El T-64 fue obra de la oficina de diseño de Járkov, la misma del T-34, dirigida por Aleksandr Morózov. El objetivo era un carro con la protección y la potencia de fuego de un carro pesado en el peso y el tamaño de uno medio. Para conseguirlo se rompió con casi todo lo anterior.",
-   "Las primeras versiones llevaban un cañón de 115 mm. El T-64A, de finales de los años sesenta, adoptó el de 125 mm, y el T-64B añadió la capacidad de disparar misiles guiados por el cañón. Se fabricaron unos 13.000 hasta 1987."
+   "Las primeras versiones llevaban un cañón de 115 mm. El T-64A, de finales de los años sesenta, adoptó el de 125 mm, y el T-64B añadió la capacidad de disparar misiles guiados por el cañón. Se fabricaron unos 13.000 hasta 1987.",
+   "Fue el primer carro de serie con cargador automático, lo que redujo la tripulación a tres hombres. Sus variantes, del T-64A al T-64BV, marcaron la evolución del diseño soviético y dieron origen a toda una familia que culminó en el T-80."
   ],
   "diseno": [
    "Un cargador automático sustituía al cuarto tripulante, lo que permitió reducir el volumen interior y, con él, el peso del blindaje necesario para protegerlo. El frontal combinaba acero con capas de material no metálico, uno de los primeros blindajes compuestos en un carro de serie. El motor, de pistones opuestos, era muy compacto.",
@@ -1628,7 +1714,13 @@
    "Durante la Guerra Fría equipó a las divisiones soviéticas situadas frente a la OTAN en Europa central y nunca se entregó a otros países.",
    "Al disolverse la Unión Soviética, la fábrica y buena parte de los carros quedaron en Ucrania, cuyo ejército lo ha tenido como carro principal. Ha combatido en Transnistria, en el Donbás desde 2014 y en la guerra iniciada en 2022."
   ],
-  "juego": "T-64A y T-64BV"
+  "juego": "T-64A y T-64BV",
+  "fuentes_extra": [
+   [
+    "Museo de Tanques de Kúbinka (Parque «Patriota»)",
+    "https://parkpatriot.ru/obekty/restavratsionno-tekhnicheskiy-tsentr/"
+   ]
+  ]
  },
  {
   "slug": "t-10",
@@ -1739,9 +1831,16 @@
   ],
   "servicio": [
    "En la guerra del Golfo de 1991 el Reino Unido desplegó unos 200 Challenger. Destruyeron alrededor de 300 carros iraquíes sin perder ninguno por fuego enemigo.",
-   "Fue sustituido por el Challenger 2 a finales de los años noventa. La mayoría de los carros retirados se cedieron a Jordania, que los empleó con el nombre de Al-Hussein."
+   "Fue sustituido por el Challenger 2 a finales de los años noventa. La mayoría de los carros retirados se cedieron a Jordania, que los empleó con el nombre de Al-Hussein.",
+   "Su blindaje Chobham fue una de las primeras aplicaciones en serie del blindaje compuesto. En la guerra del Golfo de 1991 demostró su valía frente a los T-72 iraquíes, y el ejército británico lo mantuvo en servicio hasta 2020, sustituido por el Challenger 2."
   ],
-  "juego": "Challenger 1"
+  "juego": "Challenger 1",
+  "fuentes_extra": [
+   [
+    "The Tank Museum (Bovington): colección de carros",
+    "https://tankmuseum.org/tank-nuts/tank-collection"
+   ]
+  ]
  },
  {
   "slug": "conqueror",
