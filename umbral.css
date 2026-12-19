@@ -95,3 +95,6 @@ h1 .num { font-size: 1rem; margin-bottom: .2rem; }
   .toc ol { columns: 1; }
   .heroe { padding: 4rem 0 3rem; }
 }
+.audio { margin: 1.4rem 0; padding: .9rem 1rem; background: #0f0e0a; border: 1px solid var(--borde); border-radius: 6px; }
+.audio audio { width: 100%; }
+.audio figcaption { margin-top: .5rem; font-family: var(--mono); font-size: .8rem; color: var(--suave); }
