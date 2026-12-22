@@ -28,7 +28,7 @@ img { max-width: 100%; height: auto; display: block; }
 .marca small { color: var(--suave); font-size: .72rem; }
 .punto { width: .6rem; height: .6rem; border-radius: 50%; background: var(--amarillo); box-shadow: 0 0 10px var(--amarillo); animation: parpadeo 4s infinite; }
 @keyframes parpadeo { 0%, 92%, 100% { opacity: 1; } 93% { opacity: .2; } 95% { opacity: 1; } 96% { opacity: .35; } }
-.cab nav { display: flex; gap: 1.2rem; font-family: var(--mono); font-size: .88rem; }
+.cab nav { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-family: var(--mono); font-size: .88rem; }
 .cab nav a { color: var(--suave); text-decoration: none; }
 .cab nav a:hover { color: var(--amarillo2); }
 
